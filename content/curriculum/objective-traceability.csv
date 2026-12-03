@@ -1,0 +1,400 @@
+﻿level,module_id,module_title,lesson_id,topic,proposed_primary_evidence,proposed_assessment,status
+A1,A1-M01,Les sons et l’alphabet,A1-M01-L01,"Alfabeto, nomes das letras e soletração",lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A1,A1-M01,Les sons et l’alphabet,A1-M01-L02,Fonemas e grafemas frequentes,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A1,A1-M01,Les sons et l’alphabet,A1-M01-L03,Vogais orais e nasais: primeira sensibilização,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A1,A1-M01,Les sons et l’alphabet,A1-M01-L04,"Consoantes finais, acento e ritmo",lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A1,A1-M01,Les sons et l’alphabet,A1-M01-L05,"Sons /y/, /u/, /ʁ/ e pares mínimos iniciais",listening,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A1,A1-M01,Les sons et l’alphabet,A1-M01-L06,Liaison e enchaînement introdutórios,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A1,A1-M01,Les sons et l’alphabet,A1-M01-L07,"Soletração de nomes, e-mails e endereços",lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A1,A1-M02,Saluer et se présenter,A1-M02-L01,Saudações formais e informais,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A1,A1-M02,Saluer et se présenter,A1-M02-L02,Pronomes pessoais sujeito,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A1,A1-M02,Saluer et se présenter,A1-M02-L03,Être e avoir no presente,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A1,A1-M02,Saluer et se présenter,A1-M02-L04,"Países, nacionalidades e profissões",lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A1,A1-M02,Saluer et se présenter,A1-M02-L05,Perguntas com intonação e est-ce que,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A1,A1-M02,Saluer et se présenter,A1-M02-L06,"C’est, ce sont, il est, elle est",lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A1,A1-M02,Saluer et se présenter,A1-M02-L07,Apresentação pessoal oral e escrita,listening;speaking,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A1,A1-M03,"Noms, articles et adjectifs",A1-M03-L01,Gênero e número dos substantivos,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A1,A1-M03,"Noms, articles et adjectifs",A1-M03-L02,Artigos definidos e indefinidos,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A1,A1-M03,"Noms, articles et adjectifs",A1-M03-L03,Artigos contraídos introdutórios,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A1,A1-M03,"Noms, articles et adjectifs",A1-M03-L04,Adjetivos qualificativos e concordância,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A1,A1-M03,"Noms, articles et adjectifs",A1-M03-L05,Posição frequente dos adjetivos,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A1,A1-M03,"Noms, articles et adjectifs",A1-M03-L06,C’est / ce sont + nome ou adjetivo,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A1,A1-M03,"Noms, articles et adjectifs",A1-M03-L07,Descrição de pessoas e objetos,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A1,A1-M04,"Nombres, dates et horaires",A1-M04-L01,Números cardinais,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A1,A1-M04,"Nombres, dates et horaires",A1-M04-L02,Números ordinais básicos,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A1,A1-M04,"Nombres, dates et horaires",A1-M04-L03,"Dias, meses e estações",lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A1,A1-M04,"Nombres, dates et horaires",A1-M04-L04,Data e idade,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A1,A1-M04,"Nombres, dates et horaires",A1-M04-L05,Horas e horários,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A1,A1-M04,"Nombres, dates et horaires",A1-M04-L06,"Preço, telefone e quantidades",lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A1,A1-M04,"Nombres, dates et horaires",A1-M04-L07,Marcar encontro e entender agenda,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A1,A1-M05,La vie quotidienne,A1-M05-L01,Verbos regulares -ER,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A1,A1-M05,La vie quotidienne,A1-M05-L02,"Verbos aller, faire, prendre e venir",lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A1,A1-M05,La vie quotidienne,A1-M05-L03,Presente de verbos frequentes,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A1,A1-M05,La vie quotidienne,A1-M05-L04,Negação ne…pas,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A1,A1-M05,La vie quotidienne,A1-M05-L05,Artigos partitivos introdutórios,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A1,A1-M05,La vie quotidienne,A1-M05-L06,Rotina e frequência,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A1,A1-M05,La vie quotidienne,A1-M05-L07,Descrever um dia típico,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A1,A1-M06,La famille et les relations,A1-M06-L01,Vocabulário familiar,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A1,A1-M06,La famille et les relations,A1-M06-L02,Adjetivos possessivos,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A1,A1-M06,La famille et les relations,A1-M06-L03,Pronomes tônicos,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A1,A1-M06,La famille et les relations,A1-M06-L04,Plural e concordância,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A1,A1-M06,La famille et les relations,A1-M06-L05,Descrição física e personalidade básica,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A1,A1-M06,La famille et les relations,A1-M06-L06,Árvore genealógica e relações,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A1,A1-M06,La famille et les relations,A1-M06-L07,Apresentar alguém,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A1,A1-M07,La ville et les déplacements,A1-M07-L01,Lugares da cidade,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A1,A1-M07,La ville et les déplacements,A1-M07-L02,Preposições de lugar,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A1,A1-M07,La ville et les déplacements,A1-M07-L03,Il y a / c’est,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A1,A1-M07,La ville et les déplacements,A1-M07-L04,Aller + à / au / en / aux,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A1,A1-M07,La ville et les déplacements,A1-M07-L05,Imperativo de sobrevivência,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A1,A1-M07,La ville et les déplacements,A1-M07-L06,Perguntar e dar direções,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A1,A1-M07,La ville et les déplacements,A1-M07-L07,Compreender placas e avisos,reading,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A1,A1-M08,Manger et faire des achats,A1-M08-L01,Alimentos e refeições,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A1,A1-M08,Manger et faire des achats,A1-M08-L02,Partitivos e quantidades,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A1,A1-M08,Manger et faire des achats,A1-M08-L03,"Vouloir, pouvoir, devoir",lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A1,A1-M08,Manger et faire des achats,A1-M08-L04,Demonstrativos ce/cet/cette/ces,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A1,A1-M08,Manger et faire des achats,A1-M08-L05,Perguntar preço e quantidade,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A1,A1-M08,Manger et faire des achats,A1-M08-L06,Vocabulário de lojas e restaurante,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A1,A1-M08,Manger et faire des achats,A1-M08-L07,"Pedir, comprar e pagar",lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A1,A1-M09,Loisirs et préférences,A1-M09-L01,"Aimer, adorer, préférer, détester",lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A1,A1-M09,Loisirs et préférences,A1-M09-L02,Faire de / jouer à,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A1,A1-M09,Loisirs et préférences,A1-M09-L03,Infinitivo após verbos frequentes,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A1,A1-M09,Loisirs et préférences,A1-M09-L04,"Conectores et, mais, parce que",lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A1,A1-M09,Loisirs et préférences,A1-M09-L05,Convites e respostas,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A1,A1-M09,Loisirs et préférences,A1-M09-L06,Tempo livre e atividades,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A1,A1-M09,Loisirs et préférences,A1-M09-L07,Falar de gostos e preferências,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A1,A1-M10,Consolidation A1,A1-M10-L01,Revisão de presente e verbos essenciais,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A1,A1-M10,Consolidation A1,A1-M10-L02,"Revisão de artigos, gênero e concordância",lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A1,A1-M10,Consolidation A1,A1-M10-L03,"Perguntas, negação e preposições",lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A1,A1-M10,Consolidation A1,A1-M10-L04,Reading e listening A1 cumulativos,listening;reading,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A1,A1-M10,Consolidation A1,A1-M10-L05,Writing: apresentação e mensagem curta,writing,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A1,A1-M10,Consolidation A1,A1-M10-L06,Speaking: interação cotidiana,speaking,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A1,A1-M10,Consolidation A1,A1-M10-L07,Avaliação integrada A1,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A2,A2-M01,Raconter au passé,A2-M01-L01,Passé composé com avoir,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A2,A2-M01,Raconter au passé,A2-M01-L02,Passé composé com être,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A2,A2-M01,Raconter au passé,A2-M01-L03,Particípio passado: formas frequentes,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A2,A2-M01,Raconter au passé,A2-M01-L04,Negação e advérbios no passé composé,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A2,A2-M01,Raconter au passé,A2-M01-L05,Marcadores temporais do passado,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A2,A2-M01,Raconter au passé,A2-M01-L06,Introdução contrastiva ao imparfait,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A2,A2-M01,Raconter au passé,A2-M01-L07,Narrar evento passado,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A2,A2-M02,Parler du futur et des projets,A2-M02-L01,Futur proche,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A2,A2-M02,Parler du futur et des projets,A2-M02-L02,Futur simple: formação e usos,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A2,A2-M02,Parler du futur et des projets,A2-M02-L03,Expressões de intenção e previsão,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A2,A2-M02,Parler du futur et des projets,A2-M02-L04,"Espérer, penser, croire + futuro",lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A2,A2-M02,Parler du futur et des projets,A2-M02-L05,Planejar viagem e projetos,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A2,A2-M02,Parler du futur et des projets,A2-M02-L06,Condições temporais simples,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A2,A2-M02,Parler du futur et des projets,A2-M02-L07,Apresentar planos,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A2,A2-M03,Décrire et comparer,A2-M03-L01,Imparfait descritivo,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A2,A2-M03,Décrire et comparer,A2-M03-L02,Comparativo de adjetivos e advérbios,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A2,A2-M03,Décrire et comparer,A2-M03-L03,Superlativo,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A2,A2-M03,Décrire et comparer,A2-M03-L04,Adjetivos e pronomes demonstrativos,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A2,A2-M03,Décrire et comparer,A2-M03-L05,Relativos qui e que,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A2,A2-M03,Décrire et comparer,A2-M03-L06,Descrição de lugares e experiências,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A2,A2-M03,Décrire et comparer,A2-M03-L07,Comparar opções,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A2,A2-M04,Pronoms et référence,A2-M04-L01,"COD: me, te, le, la, nous, vous, les",lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A2,A2-M04,Pronoms et référence,A2-M04-L02,"COI: me, te, lui, nous, vous, leur",lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A2,A2-M04,Pronoms et référence,A2-M04-L03,Ordem dos pronomes em frases simples,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A2,A2-M04,Pronoms et référence,A2-M04-L04,Y e en introdutórios,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A2,A2-M04,Pronoms et référence,A2-M04-L05,Pronomes tônicos e preposições,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A2,A2-M04,Pronoms et référence,A2-M04-L06,Referência e coesão,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A2,A2-M04,Pronoms et référence,A2-M04-L07,Reformular evitando repetição,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A2,A2-M05,Vie pratique et services,A2-M05-L01,Vocabulário de saúde,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A2,A2-M05,Vie pratique et services,A2-M05-L02,"Corpo, sintomas e recomendações",lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A2,A2-M05,Vie pratique et services,A2-M05-L03,Imperativo afirmativo e negativo,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A2,A2-M05,Vie pratique et services,A2-M05-L04,"Devoir, pouvoir, il faut",lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A2,A2-M05,Vie pratique et services,A2-M05-L05,Serviços públicos e administrativos,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A2,A2-M05,Vie pratique et services,A2-M05-L06,Formular reclamação simples,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A2,A2-M05,Vie pratique et services,A2-M05-L07,Interação em situações práticas,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A2,A2-M06,Voyages et mobilité,A2-M06-L01,Transporte e hospedagem,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A2,A2-M06,Voyages et mobilité,A2-M06-L02,Preposições geográficas,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A2,A2-M06,Voyages et mobilité,A2-M06-L03,Pronomes relativos où,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A2,A2-M06,Voyages et mobilité,A2-M06-L04,Passé composé em relatos de viagem,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A2,A2-M06,Voyages et mobilité,A2-M06-L05,Perguntar informação e resolver imprevisto,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A2,A2-M06,Voyages et mobilité,A2-M06-L06,Avisos e horários,reading,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A2,A2-M06,Voyages et mobilité,A2-M06-L07,Relatar uma viagem,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A2,A2-M07,Travail et études,A2-M07-L01,Profissões e ambiente de trabalho,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A2,A2-M07,Travail et études,A2-M07-L02,Rotina profissional,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A2,A2-M07,Travail et études,A2-M07-L03,Pronomes possessivos,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A2,A2-M07,Travail et études,A2-M07-L04,Expressar obrigação e permissão,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A2,A2-M07,Travail et études,A2-M07-L05,E-mails simples formais,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A2,A2-M07,Travail et études,A2-M07-L06,Entrevista básica,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A2,A2-M07,Travail et études,A2-M07-L07,Descrever experiência e planos,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A2,A2-M08,Médias et communication,A2-M08-L01,Vocabulário de mídia,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A2,A2-M08,Médias et communication,A2-M08-L02,Falar sobre frequência e hábitos,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A2,A2-M08,Médias et communication,A2-M08-L03,Conectores temporels,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A2,A2-M08,Médias et communication,A2-M08-L04,Discurso reportado introdutório,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A2,A2-M08,Médias et communication,A2-M08-L05,Compreender mensagens e anúncios,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A2,A2-M08,Médias et communication,A2-M08-L06,Opinião simples sobre mídia,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A2,A2-M08,Médias et communication,A2-M08-L07,Resumo curto,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A2,A2-M09,Relations et société,A2-M09-L01,"Convites, conselhos e sugestões",lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A2,A2-M09,Relations et société,A2-M09-L02,Condicional de polidez introdutório,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A2,A2-M09,Relations et société,A2-M09-L03,Expressões de causa e consequência,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A2,A2-M09,Relations et société,A2-M09-L04,Pronomes indefinidos frequentes,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A2,A2-M09,Relations et société,A2-M09-L05,Conflitos e soluções,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A2,A2-M09,Relations et société,A2-M09-L06,Descrever experiência social,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A2,A2-M09,Relations et société,A2-M09-L07,Argumentar em situações familiares,speaking,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A2,A2-M10,Écrit fonctionnel,A2-M10-L01,"Mensagem, e-mail e formulário",lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A2,A2-M10,Écrit fonctionnel,A2-M10-L02,Narrativa curta,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A2,A2-M10,Écrit fonctionnel,A2-M10-L03,Descrição de experiência,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A2,A2-M10,Écrit fonctionnel,A2-M10-L04,Conectores básicos de organização,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A2,A2-M10,Écrit fonctionnel,A2-M10-L05,Pontuação e registro,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A2,A2-M10,Écrit fonctionnel,A2-M10-L06,Revisão de erros frequentes,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A2,A2-M10,Écrit fonctionnel,A2-M10-L07,Produção escrita A2,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A2,A2-M11,Consolidation A2,A2-M11-L01,Revisão de tempos verbais,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A2,A2-M11,Consolidation A2,A2-M11-L02,Revisão de pronomes,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A2,A2-M11,Consolidation A2,A2-M11-L03,Leitura funcional e informativa,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A2,A2-M11,Consolidation A2,A2-M11-L04,Listening de diálogos cotidianos,listening,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A2,A2-M11,Consolidation A2,A2-M11-L05,Speaking de situações práticas,speaking,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A2,A2-M11,Consolidation A2,A2-M11-L06,Writing de narrativa e e-mail,writing,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+A2,A2-M11,Consolidation A2,A2-M11-L07,Avaliação integrada A2,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B1,B1-M01,Temps du passé et récit,B1-M01-L01,Imparfait versus passé composé,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B1,B1-M01,Temps du passé et récit,B1-M01-L02,Plus-que-parfait,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B1,B1-M01,Temps du passé et récit,B1-M01-L03,Concordância do particípio com être,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B1,B1-M01,Temps du passé et récit,B1-M01-L04,Marcadores temporais e aspecto,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B1,B1-M01,Temps du passé et récit,B1-M01-L05,Organizar narrativa complexa,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B1,B1-M01,Temps du passé et récit,B1-M01-L06,Relatar incidente e experiência,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B1,B1-M01,Temps du passé et récit,B1-M01-L07,Revisão e produção narrativa,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B1,B1-M02,"Futur, conditionnel et hypothèses",B1-M02-L01,Futur simple aprofundado,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B1,B1-M02,"Futur, conditionnel et hypothèses",B1-M02-L02,Conditionnel présent,speaking,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B1,B1-M02,"Futur, conditionnel et hypothèses",B1-M02-L03,Conditionnel passé,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B1,B1-M02,"Futur, conditionnel et hypothèses",B1-M02-L04,Si + présent/futur,speaking,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B1,B1-M02,"Futur, conditionnel et hypothèses",B1-M02-L05,Si + imparfait/conditionnel,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B1,B1-M02,"Futur, conditionnel et hypothèses",B1-M02-L06,"Expressar hipótese, desejo e arrependimento",lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B1,B1-M02,"Futur, conditionnel et hypothèses",B1-M02-L07,Resolver cenários hipotéticos,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B1,B1-M03,Subjonctif présent,B1-M03-L01,Formação regular e irregular frequente,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B1,B1-M03,Subjonctif présent,B1-M03-L02,"Il faut que, bien que, pour que",lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B1,B1-M03,Subjonctif présent,B1-M03-L03,"Desejo, necessidade e emoção",lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B1,B1-M03,Subjonctif présent,B1-M03-L04,Indicatif ou subjonctif: contraste,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B1,B1-M03,Subjonctif présent,B1-M03-L05,Negação e dúvida,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B1,B1-M03,Subjonctif présent,B1-M03-L06,Subjonctif em argumentação,speaking,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B1,B1-M03,Subjonctif présent,B1-M03-L07,Produção contextualizada,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B1,B1-M04,Pronoms et propositions relatives,B1-M04-L01,"Qui, que, où, dont",lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B1,B1-M04,Pronoms et propositions relatives,B1-M04-L02,Lequel e formas contraídas,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B1,B1-M04,Pronoms et propositions relatives,B1-M04-L03,Y e en em contextos variados,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B1,B1-M04,Pronoms et propositions relatives,B1-M04-L04,Duplo pronome: ordem,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B1,B1-M04,Pronoms et propositions relatives,B1-M04-L05,Relativas explicativas e restritivas,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B1,B1-M04,Pronoms et propositions relatives,B1-M04-L06,Coesão referencial,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B1,B1-M04,Pronoms et propositions relatives,B1-M04-L07,Reescrita e precisão,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B1,B1-M05,Discours rapporté et voix,B1-M05-L01,Discurso direto e indireto,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B1,B1-M05,Discours rapporté et voix,B1-M05-L02,Concordância de tempos introdutória,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B1,B1-M05,Discours rapporté et voix,B1-M05-L03,Pronomes e advérbios de referência,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B1,B1-M05,Discours rapporté et voix,B1-M05-L04,Voz passiva,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B1,B1-M05,Discours rapporté et voix,B1-M05-L05,Construções impessoais,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B1,B1-M05,Discours rapporté et voix,B1-M05-L06,Relatar fala e notícia,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B1,B1-M05,Discours rapporté et voix,B1-M05-L07,Transformação de enunciados,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B1,B1-M06,Argumenter et exprimer son opinion,B1-M06-L01,Concordar e discordar com nuance,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B1,B1-M06,Argumenter et exprimer son opinion,B1-M06-L02,"Causa, consequência e oposição",lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B1,B1-M06,Argumenter et exprimer son opinion,B1-M06-L03,Conectores de organização,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B1,B1-M06,Argumenter et exprimer son opinion,B1-M06-L04,Exemplos e justificativas,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B1,B1-M06,Argumenter et exprimer son opinion,B1-M06-L05,Estrutura de parágrafo argumentativo,speaking,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B1,B1-M06,Argumenter et exprimer son opinion,B1-M06-L06,Debate sobre tema social,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B1,B1-M06,Argumenter et exprimer son opinion,B1-M06-L07,Texto de opinião B1,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B1,B1-M07,Société et actualité,B1-M07-L01,Ler notícias e identificar ideia central,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B1,B1-M07,Société et actualité,B1-M07-L02,Vocabulário de sociedade,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B1,B1-M07,Société et actualité,B1-M07-L03,Educação e trabalho,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B1,B1-M07,Société et actualité,B1-M07-L04,Meio ambiente e consumo,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B1,B1-M07,Société et actualité,B1-M07-L05,Tecnologia e vida cotidiana,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B1,B1-M07,Société et actualité,B1-M07-L06,Distinguir fato e opinião,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B1,B1-M07,Société et actualité,B1-M07-L07,Resumo e comentário,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B1,B1-M08,Communication professionnelle,B1-M08-L01,E-mail formal e informal,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B1,B1-M08,Communication professionnelle,B1-M08-L02,Solicitações e reclamações,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B1,B1-M08,Communication professionnelle,B1-M08-L03,Reuniões e compromissos,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B1,B1-M08,Communication professionnelle,B1-M08-L04,Entrevista de emprego,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B1,B1-M08,Communication professionnelle,B1-M08-L05,Explicar problema e solução,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B1,B1-M08,Communication professionnelle,B1-M08-L06,Registro e polidez,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B1,B1-M08,Communication professionnelle,B1-M08-L07,Simulação profissional,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B1,B1-M09,Compréhension orale B1,B1-M09-L01,Identificar tema e intenção,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B1,B1-M09,Compréhension orale B1,B1-M09-L02,Extrair informação específica,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B1,B1-M09,Compréhension orale B1,B1-M09-L03,Reconhecer conectores orais,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B1,B1-M09,Compréhension orale B1,B1-M09-L04,Compreender fala espontânea clara,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B1,B1-M09,Compréhension orale B1,B1-M09-L05,Inferir atitude e opinião,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B1,B1-M09,Compréhension orale B1,B1-M09-L06,Tomar notas úteis,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B1,B1-M09,Compréhension orale B1,B1-M09-L07,Treino com áudio autêntico adaptado,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B1,B1-M10,Compréhension écrite B1,B1-M10-L01,Estratégias de leitura global,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B1,B1-M10,Compréhension écrite B1,B1-M10-L02,Localizar informação,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B1,B1-M10,Compréhension écrite B1,B1-M10-L03,Inferir vocabulário pelo contexto,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B1,B1-M10,Compréhension écrite B1,B1-M10-L04,Reconhecer estrutura textual,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B1,B1-M10,Compréhension écrite B1,B1-M10-L05,Identificar argumento e exemplo,speaking,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B1,B1-M10,Compréhension écrite B1,B1-M10-L06,Ler instruções e textos informativos,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B1,B1-M10,Compréhension écrite B1,B1-M10-L07,Questões integradas,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B1,B1-M11,Production écrite et orale B1,B1-M11-L01,Narrativa organizada,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B1,B1-M11,Production écrite et orale B1,B1-M11-L02,E-mail e carta argumentativa,speaking,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B1,B1-M11,Production écrite et orale B1,B1-M11-L03,Expor opinião com justificativa,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B1,B1-M11,Production écrite et orale B1,B1-M11-L04,Apresentação oral estruturada,listening;speaking,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B1,B1-M11,Production écrite et orale B1,B1-M11-L05,Interação e pedido de esclarecimento,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B1,B1-M11,Production écrite et orale B1,B1-M11-L06,Autocorreção e revisão,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B1,B1-M11,Production écrite et orale B1,B1-M11-L07,Portfólio B1,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B1,B1-M12,Consolidation B1,B1-M12-L01,Revisão gramatical cumulativa,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B1,B1-M12,Consolidation B1,B1-M12-L02,Vocabulário e expressões B1,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B1,B1-M12,Consolidation B1,B1-M12-L03,Listening integrado,listening,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B1,B1-M12,Consolidation B1,B1-M12-L04,Reading integrado,reading,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B1,B1-M12,Consolidation B1,B1-M12-L05,Writing cronometrado,writing,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B1,B1-M12,Consolidation B1,B1-M12-L06,Speaking cronometrado,speaking,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B1,B1-M12,Consolidation B1,B1-M12-L07,Avaliação integrada B1,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B2,B2-M01,Maîtrise des temps et modes,B2-M01-L01,Subjonctif: usos e restrições,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B2,B2-M01,Maîtrise des temps et modes,B2-M01-L02,Indicatif/subjonctif em orações complexas,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B2,B2-M01,Maîtrise des temps et modes,B2-M01-L03,Conditionnel e hipóteses irreais,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B2,B2-M01,Maîtrise des temps et modes,B2-M01-L04,Concordância de tempos,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B2,B2-M01,Maîtrise des temps et modes,B2-M01-L05,Passé simple: reconhecimento de leitura,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B2,B2-M01,Maîtrise des temps et modes,B2-M01-L06,Infinitivo passado e gérondif,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B2,B2-M01,Maîtrise des temps et modes,B2-M01-L07,Precisão temporal em textos,listening;speaking,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B2,B2-M02,Syntaxe complexe,B2-M02-L01,Voz passiva e transformação,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B2,B2-M02,Syntaxe complexe,B2-M02-L02,Ênfase: mise en relief,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B2,B2-M02,Syntaxe complexe,B2-M02-L03,Nominalização,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B2,B2-M02,Syntaxe complexe,B2-M02-L04,Orações subordinadas,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B2,B2-M02,Syntaxe complexe,B2-M02-L05,Participiais e infinitivas,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B2,B2-M02,Syntaxe complexe,B2-M02-L06,Construções impessoais,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B2,B2-M02,Syntaxe complexe,B2-M02-L07,Reescrita sintática,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B2,B2-M03,Connecteurs et cohésion,B2-M03-L01,Oposição e concessão,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B2,B2-M03,Connecteurs et cohésion,B2-M03-L02,Causa e consequência avançadas,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B2,B2-M03,Connecteurs et cohésion,B2-M03-L03,Condição e finalidade,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B2,B2-M03,Connecteurs et cohésion,B2-M03-L04,Conectores de conclusão,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B2,B2-M03,Connecteurs et cohésion,B2-M03-L05,Progressão temática,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B2,B2-M03,Connecteurs et cohésion,B2-M03-L06,Anáfora e catáfora,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B2,B2-M03,Connecteurs et cohésion,B2-M03-L07,Coesão de ensaio,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B2,B2-M04,Lexique et précision,B2-M04-L01,Sinonímia e diferenças de registro,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B2,B2-M04,Lexique et précision,B2-M04-L02,Falsos cognatos português-francês,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B2,B2-M04,Lexique et précision,B2-M04-L03,Collocations e combinações lexicais,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B2,B2-M04,Lexique et précision,B2-M04-L04,Derivação e famílias de palavras,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B2,B2-M04,Lexique et précision,B2-M04-L05,Polissemia e conotação,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B2,B2-M04,Lexique et précision,B2-M04-L06,Expressões idiomáticas frequentes,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B2,B2-M04,Lexique et précision,B2-M04-L07,Escolha lexical precisa,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B2,B2-M05,Argumentation structurée,B2-M05-L01,"Tese, antítese e síntese",lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B2,B2-M05,Argumentation structurée,B2-M05-L02,Construir argumento e contra-argumento,speaking,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B2,B2-M05,Argumentation structurée,B2-M05-L03,Exemplificação e evidência,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B2,B2-M05,Argumentation structurée,B2-M05-L04,Concessão e refutação,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B2,B2-M05,Argumentation structurée,B2-M05-L05,Falácias e consistência,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B2,B2-M05,Argumentation structurée,B2-M05-L06,Conclusão persuasiva,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B2,B2-M05,Argumentation structurée,B2-M05-L07,Debate estruturado,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B2,B2-M06,Médias et analyse critique,B2-M06-L01,Reportagem e editorial,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B2,B2-M06,Médias et analyse critique,B2-M06-L02,Entrevista e debate,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B2,B2-M06,Médias et analyse critique,B2-M06-L03,Identificar enquadramento,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B2,B2-M06,Médias et analyse critique,B2-M06-L04,"Separar fato, opinião e inferência",lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B2,B2-M06,Médias et analyse critique,B2-M06-L05,Avaliar confiabilidade de fonte,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B2,B2-M06,Médias et analyse critique,B2-M06-L06,Resumo crítico,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B2,B2-M06,Médias et analyse critique,B2-M06-L07,Análise comparativa,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B2,B2-M07,"Société, économie et environnement",B2-M07-L01,Desigualdade e políticas públicas,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B2,B2-M07,"Société, économie et environnement",B2-M07-L02,Economia e consumo,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B2,B2-M07,"Société, économie et environnement",B2-M07-L03,Sustentabilidade,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B2,B2-M07,"Société, économie et environnement",B2-M07-L04,Ciência e tecnologia,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B2,B2-M07,"Société, économie et environnement",B2-M07-L05,Cultura e identidade,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B2,B2-M07,"Société, économie et environnement",B2-M07-L06,Trabalho e transformações sociais,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B2,B2-M07,"Société, économie et environnement",B2-M07-L07,Debate temático,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B2,B2-M08,Communication professionnelle avancée,B2-M08-L01,Apresentação de proposta,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B2,B2-M08,Communication professionnelle avancée,B2-M08-L02,Negociação e persuasão,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B2,B2-M08,Communication professionnelle avancée,B2-M08-L03,Reunião e tomada de decisão,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B2,B2-M08,Communication professionnelle avancée,B2-M08-L04,E-mail profissional complexo,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B2,B2-M08,Communication professionnelle avancée,B2-M08-L05,Relatório e recomendação,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B2,B2-M08,Communication professionnelle avancée,B2-M08-L06,Desacordo diplomático,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B2,B2-M08,Communication professionnelle avancée,B2-M08-L07,Simulação profissional,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B2,B2-M09,Compréhension orale B2,B2-M09-L01,Discurso espontâneo e ritmo natural,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B2,B2-M09,Compréhension orale B2,B2-M09-L02,Sotaques e variação francófona,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B2,B2-M09,Compréhension orale B2,B2-M09-L03,Inferência de implícitos,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B2,B2-M09,Compréhension orale B2,B2-M09-L04,Ironia e atitude,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B2,B2-M09,Compréhension orale B2,B2-M09-L05,Debate com múltiplos interlocutores,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B2,B2-M09,Compréhension orale B2,B2-M09-L06,Tomada de notas seletiva,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B2,B2-M09,Compréhension orale B2,B2-M09-L07,Listening cronometrado,listening,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B2,B2-M10,Compréhension écrite B2,B2-M10-L01,Textos longos e densos,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B2,B2-M10,Compréhension écrite B2,B2-M10-L02,Inferência e pressupostos,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B2,B2-M10,Compréhension écrite B2,B2-M10-L03,Referência pronominal complexa,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B2,B2-M10,Compréhension écrite B2,B2-M10-L04,Estrutura argumentativa,speaking,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B2,B2-M10,Compréhension écrite B2,B2-M10-L05,Vocabulário abstrato pelo contexto,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B2,B2-M10,Compréhension écrite B2,B2-M10-L06,Comparação de fontes,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B2,B2-M10,Compréhension écrite B2,B2-M10-L07,Reading cronometrado,reading,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B2,B2-M11,Production écrite et orale B2,B2-M11-L01,Ensaio argumentativo,speaking,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B2,B2-M11,Production écrite et orale B2,B2-M11-L02,Síntese de documentos,reading,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B2,B2-M11,Production écrite et orale B2,B2-M11-L03,Carta formal de reclamação,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B2,B2-M11,Production écrite et orale B2,B2-M11-L04,Apresentação e defesa de proposta,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B2,B2-M11,Production écrite et orale B2,B2-M11-L05,Debate e resposta a objeções,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B2,B2-M11,Production écrite et orale B2,B2-M11-L06,Fluência e precisão,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B2,B2-M11,Production écrite et orale B2,B2-M11-L07,Portfólio B2,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B2,B2-M12,Consolidation B2,B2-M12-L01,Auditoria de lacunas gramaticais,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B2,B2-M12,Consolidation B2,B2-M12-L02,Auditoria lexical,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B2,B2-M12,Consolidation B2,B2-M12-L03,Listening integrado,listening,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B2,B2-M12,Consolidation B2,B2-M12-L04,Reading integrado,reading,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B2,B2-M12,Consolidation B2,B2-M12-L05,Writing com limite de tempo,writing,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B2,B2-M12,Consolidation B2,B2-M12-L06,Speaking com limite de tempo,speaking,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+B2,B2-M12,Consolidation B2,B2-M12-L07,Avaliação integrada B2,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+C1,C1-M01,Grammaire et précision avancées,C1-M01-L01,Subordinação complexa,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+C1,C1-M01,Grammaire et précision avancées,C1-M01-L02,Concordância e modos em contextos sutis,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+C1,C1-M01,Grammaire et précision avancées,C1-M01-L03,Inversão e ordem marcada,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+C1,C1-M01,Grammaire et précision avancées,C1-M01-L04,Elipse e estruturas reduzidas,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+C1,C1-M01,Grammaire et précision avancées,C1-M01-L05,Nominalização avançada,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+C1,C1-M01,Grammaire et précision avancées,C1-M01-L06,Pontuação e sintaxe de período longo,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+C1,C1-M01,Grammaire et précision avancées,C1-M01-L07,Edição de precisão,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+C1,C1-M02,Registres et pragmatique,C1-M02-L01,"Formal, neutro, familiar e coloquial",lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+C1,C1-M02,Registres et pragmatique,C1-M02-L02,Polidez e mitigação,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+C1,C1-M02,Registres et pragmatique,C1-M02-L03,Implicatura e pressuposição,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+C1,C1-M02,Registres et pragmatique,C1-M02-L04,Atos de fala indiretos,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+C1,C1-M02,Registres et pragmatique,C1-M02-L05,Adequação ao interlocutor,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+C1,C1-M02,Registres et pragmatique,C1-M02-L06,Variação regional e sociolinguística,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+C1,C1-M02,Registres et pragmatique,C1-M02-L07,Reformulação pragmática,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+C1,C1-M03,Nuances sémantiques,C1-M03-L01,Conotação e valor expressivo,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+C1,C1-M03,Nuances sémantiques,C1-M03-L02,Parônimos e quase-sinônimos,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+C1,C1-M03,Nuances sémantiques,C1-M03-L03,Intensidade e atenuação,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+C1,C1-M03,Nuances sémantiques,C1-M03-L04,Modalização,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+C1,C1-M03,Nuances sémantiques,C1-M03-L05,Ambiguidade e desambiguação,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+C1,C1-M03,Nuances sémantiques,C1-M03-L06,Precisão terminológica,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+C1,C1-M03,Nuances sémantiques,C1-M03-L07,Análise de nuances,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+C1,C1-M04,Idiomatismes et collocations,C1-M04-L01,Locuções verbais e nominais,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+C1,C1-M04,Idiomatismes et collocations,C1-M04-L02,Expressões idiomáticas por contexto,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+C1,C1-M04,Idiomatismes et collocations,C1-M04-L03,Colocações avançadas,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+C1,C1-M04,Idiomatismes et collocations,C1-M04-L04,Metáforas convencionais,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+C1,C1-M04,Idiomatismes et collocations,C1-M04-L05,Provérbios e fórmulas discursivas,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+C1,C1-M04,Idiomatismes et collocations,C1-M04-L06,Uso e registro de expressões,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+C1,C1-M04,Idiomatismes et collocations,C1-M04-L07,Produção lexical natural,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+C1,C1-M05,Rhétorique et argumentation,C1-M05-L01,Estratégias retóricas,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+C1,C1-M05,Rhétorique et argumentation,C1-M05-L02,"Ethos, pathos e logos",lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+C1,C1-M05,Rhétorique et argumentation,C1-M05-L03,Refutação sofisticada,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+C1,C1-M05,Rhétorique et argumentation,C1-M05-L04,Concessão e nuance,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+C1,C1-M05,Rhétorique et argumentation,C1-M05-L05,Organização de discurso longo,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+C1,C1-M05,Rhétorique et argumentation,C1-M05-L06,Argumentação oral espontânea,listening;speaking,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+C1,C1-M05,Rhétorique et argumentation,C1-M05-L07,Debate avançado,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+C1,C1-M06,Synthèse de documents,C1-M06-L01,Leitura cruzada de fontes,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+C1,C1-M06,Synthèse de documents,C1-M06-L02,Identificar convergências e divergências,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+C1,C1-M06,Synthèse de documents,C1-M06-L03,Hierarquizar informação,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+C1,C1-M06,Synthèse de documents,C1-M06-L04,Paráfrase sem distorção,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+C1,C1-M06,Synthèse de documents,C1-M06-L05,Síntese neutra,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+C1,C1-M06,Synthèse de documents,C1-M06-L06,Síntese argumentada,speaking,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+C1,C1-M06,Synthèse de documents,C1-M06-L07,Produção de síntese,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+C1,C1-M07,Analyse critique et médias,C1-M07-L01,Editorial e ensaio,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+C1,C1-M07,Analyse critique et médias,C1-M07-L02,Discurso político e institucional,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+C1,C1-M07,Analyse critique et médias,C1-M07-L03,Retórica midiática,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+C1,C1-M07,Analyse critique et médias,C1-M07-L04,Viés e enquadramento,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+C1,C1-M07,Analyse critique et médias,C1-M07-L05,Argumentos implícitos,speaking,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+C1,C1-M07,Analyse critique et médias,C1-M07-L06,Avaliação crítica de evidências,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+C1,C1-M07,Analyse critique et médias,C1-M07-L07,Comentário analítico,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+C1,C1-M08,Français académique,C1-M08-L01,Estrutura de ensaio acadêmico,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+C1,C1-M08,Français académique,C1-M08-L02,Definição e delimitação de conceitos,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+C1,C1-M08,Français académique,C1-M08-L03,Citação e paráfrase responsáveis,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+C1,C1-M08,Français académique,C1-M08-L04,Hedging e cautela epistemológica,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+C1,C1-M08,Français académique,C1-M08-L05,Conectores acadêmicos,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+C1,C1-M08,Français académique,C1-M08-L06,Resumo e abstract,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+C1,C1-M08,Français académique,C1-M08-L07,Apresentação acadêmica,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+C1,C1-M09,Français professionnel expert,C1-M09-L01,Relatório executivo,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+C1,C1-M09,Français professionnel expert,C1-M09-L02,Proposta e recomendação,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+C1,C1-M09,Français professionnel expert,C1-M09-L03,Negociação complexa,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+C1,C1-M09,Français professionnel expert,C1-M09-L04,Comunicação intercultural,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+C1,C1-M09,Français professionnel expert,C1-M09-L05,Gestão de conflito,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+C1,C1-M09,Français professionnel expert,C1-M09-L06,Apresentação técnica,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+C1,C1-M09,Français professionnel expert,C1-M09-L07,Simulação profissional avançada,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+C1,C1-M10,Compréhension orale C1,C1-M10-L01,Conferências e entrevistas longas,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+C1,C1-M10,Compréhension orale C1,C1-M10-L02,Debates rápidos e sobreposição,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+C1,C1-M10,Compréhension orale C1,C1-M10-L03,Inferências e subentendidos,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+C1,C1-M10,Compréhension orale C1,C1-M10-L04,"Humor, ironia e implícitos",lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+C1,C1-M10,Compréhension orale C1,C1-M10-L05,Variação de sotaques,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+C1,C1-M10,Compréhension orale C1,C1-M10-L06,Tomada de notas e síntese,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+C1,C1-M10,Compréhension orale C1,C1-M10-L07,Listening avançado,listening,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+C1,C1-M11,Compréhension écrite et production C1,C1-M11-L01,Textos abstratos e literários,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+C1,C1-M11,Compréhension écrite et production C1,C1-M11-L02,Argumentação densa,speaking,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+C1,C1-M11,Compréhension écrite et production C1,C1-M11-L03,Síntese de múltiplas fontes,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+C1,C1-M11,Compréhension écrite et production C1,C1-M11-L04,Ensaio crítico,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+C1,C1-M11,Compréhension écrite et production C1,C1-M11-L05,Produção formal sofisticada,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+C1,C1-M11,Compréhension écrite et production C1,C1-M11-L06,Revisão de estilo e precisão,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+C1,C1-M11,Compréhension écrite et production C1,C1-M11-L07,Portfólio C1,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+C1,C1-M12,Consolidation C1,C1-M12-L01,Auditoria global de precisão,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+C1,C1-M12,Consolidation C1,C1-M12-L02,Vocabulário avançado e collocations,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+C1,C1-M12,Consolidation C1,C1-M12-L03,Listening integrado,listening,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+C1,C1-M12,Consolidation C1,C1-M12-L04,Reading integrado,reading,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+C1,C1-M12,Consolidation C1,C1-M12-L05,Writing avançado cronometrado,writing,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+C1,C1-M12,Consolidation C1,C1-M12-L06,Speaking avançado cronometrado,speaking,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review
+C1,C1-M12,Consolidation C1,C1-M12-L07,Avaliação integrada C1,lexico-grammar,retrieval_quiz + contextual_transfer,proposed_mapping_requires_academic_review

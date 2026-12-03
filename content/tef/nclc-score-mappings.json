@@ -1,0 +1,352 @@
+{
+  "schema_version": "2.0.0",
+  "verified_on": "2026-12-03",
+  "warning": "Do not interchange these tables. Select by the purpose of use and the test date. Re-check official sources before any immigration submission.",
+  "tables": [
+    {
+      "id": "tef_canada_ircc_express_entry_ancien_score",
+      "purpose": "Entering TEF Canada results in an Express Entry profile, as instructed by IRCC",
+      "score_scale": "Équivalence ancien score",
+      "source_url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/documents/language-test.html",
+      "source_authority": "Immigration, Refugees and Citizenship Canada (IRCC)",
+      "verified_on": "2026-12-03",
+      "levels": [
+        {
+          "nclc": 4,
+          "speaking": [
+            181,
+            225
+          ],
+          "listening": [
+            145,
+            180
+          ],
+          "reading": [
+            121,
+            150
+          ],
+          "writing": [
+            181,
+            225
+          ]
+        },
+        {
+          "nclc": 5,
+          "speaking": [
+            226,
+            270
+          ],
+          "listening": [
+            181,
+            216
+          ],
+          "reading": [
+            151,
+            180
+          ],
+          "writing": [
+            226,
+            270
+          ]
+        },
+        {
+          "nclc": 6,
+          "speaking": [
+            271,
+            309
+          ],
+          "listening": [
+            217,
+            248
+          ],
+          "reading": [
+            181,
+            206
+          ],
+          "writing": [
+            271,
+            309
+          ]
+        },
+        {
+          "nclc": 7,
+          "speaking": [
+            310,
+            348
+          ],
+          "listening": [
+            249,
+            279
+          ],
+          "reading": [
+            207,
+            232
+          ],
+          "writing": [
+            310,
+            348
+          ]
+        },
+        {
+          "nclc": 8,
+          "speaking": [
+            349,
+            370
+          ],
+          "listening": [
+            280,
+            297
+          ],
+          "reading": [
+            233,
+            247
+          ],
+          "writing": [
+            349,
+            370
+          ]
+        },
+        {
+          "nclc": 9,
+          "speaking": [
+            371,
+            392
+          ],
+          "listening": [
+            298,
+            315
+          ],
+          "reading": [
+            248,
+            262
+          ],
+          "writing": [
+            371,
+            392
+          ]
+        },
+        {
+          "nclc": 10,
+          "speaking": [
+            393,
+            450
+          ],
+          "listening": [
+            316,
+            360
+          ],
+          "reading": [
+            263,
+            300
+          ],
+          "writing": [
+            393,
+            450
+          ]
+        }
+      ],
+      "critical_instruction": "IRCC explicitly says to use the Équivalence ancien score column for Express Entry; do not enter Score / 699 values in the Express Entry profile."
+    },
+    {
+      "id": "tef_canada_nclc_score_699",
+      "purpose": "Interpret the TEF Canada certificate score / 699 against NCLC, not the Express Entry field mapping",
+      "score_scale": "Score / 699",
+      "source_url": "https://tefcanada.ca/wp-content/uploads/2025/06/correspondance-tef-nclc-cmps.pdf",
+      "source_authority": "TEF Canada / CCI Paris Île-de-France published correspondence table",
+      "verified_on": "2026-12-03",
+      "levels": [
+        {
+          "nclc": "below_4",
+          "reading": [
+            0,
+            305
+          ],
+          "listening": [
+            0,
+            305
+          ],
+          "writing": [
+            0,
+            267
+          ],
+          "speaking": [
+            0,
+            327
+          ]
+        },
+        {
+          "nclc": 4,
+          "reading": [
+            306,
+            351
+          ],
+          "listening": [
+            306,
+            351
+          ],
+          "writing": [
+            268,
+            329
+          ],
+          "speaking": [
+            328,
+            386
+          ]
+        },
+        {
+          "nclc": 5,
+          "reading": [
+            352,
+            392
+          ],
+          "listening": [
+            352,
+            392
+          ],
+          "writing": [
+            330,
+            378
+          ],
+          "speaking": [
+            387,
+            421
+          ]
+        },
+        {
+          "nclc": 6,
+          "reading": [
+            393,
+            433
+          ],
+          "listening": [
+            393,
+            433
+          ],
+          "writing": [
+            379,
+            427
+          ],
+          "speaking": [
+            422,
+            455
+          ]
+        },
+        {
+          "nclc": 7,
+          "reading": [
+            434,
+            461
+          ],
+          "listening": [
+            434,
+            461
+          ],
+          "writing": [
+            428,
+            471
+          ],
+          "speaking": [
+            456,
+            493
+          ]
+        },
+        {
+          "nclc": 8,
+          "reading": [
+            462,
+            502
+          ],
+          "listening": [
+            462,
+            502
+          ],
+          "writing": [
+            472,
+            511
+          ],
+          "speaking": [
+            494,
+            517
+          ]
+        },
+        {
+          "nclc": 9,
+          "reading": [
+            503,
+            545
+          ],
+          "listening": [
+            503,
+            545
+          ],
+          "writing": [
+            512,
+            557
+          ],
+          "speaking": [
+            518,
+            555
+          ]
+        },
+        {
+          "nclc": 10,
+          "reading": [
+            546,
+            572
+          ],
+          "listening": [
+            546,
+            572
+          ],
+          "writing": [
+            558,
+            576
+          ],
+          "speaking": [
+            556,
+            591
+          ]
+        },
+        {
+          "nclc": 11,
+          "reading": [
+            573,
+            614
+          ],
+          "listening": [
+            573,
+            614
+          ],
+          "writing": [
+            577,
+            618
+          ],
+          "speaking": [
+            592,
+            641
+          ]
+        },
+        {
+          "nclc": 12,
+          "reading": [
+            615,
+            699
+          ],
+          "listening": [
+            615,
+            699
+          ],
+          "writing": [
+            619,
+            699
+          ],
+          "speaking": [
+            642,
+            699
+          ]
+        }
+      ],
+      "notes": "The PDF table has separate ranges for reading/listening, writing and speaking. This JSON stores the same ranges per skill."
+    }
+  ]
+}

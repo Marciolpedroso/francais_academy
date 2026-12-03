@@ -1,0 +1,79 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Windows temporary files
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+~$*
+
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*credentials*
+*secret*
+*token*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+.tox/
+.nox/
+.venv/
+venv/
+env/
+ENV/
+pip-wheel-metadata/
+build/
+dist/
+*.egg-info/
+
+# Node.js and frontend tooling
+node_modules/
+.npm/
+.yarn/
+.pnp.*
+*.tsbuildinfo
+vite.config.*.timestamp-*
+
+# IDE settings (keep shared project settings if added explicitly later)
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+
+# Local application data and databases
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.sqlite-*
+data/
+instance/
+uploads/
+media-local/
+
+# Logs and reports generated locally
+*.log
+logs/
+test-results/
+playwright-report/
+artifacts/

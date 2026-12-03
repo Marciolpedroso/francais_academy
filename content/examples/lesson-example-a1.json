@@ -1,0 +1,73 @@
+{
+  "metadata": {
+    "id": "A1-M02-L07",
+    "version": "1.0.0",
+    "level": "A1",
+    "module_id": "A1-M02",
+    "title": "Se présenter en quelques phrases",
+    "estimated_minutes": 35,
+    "status": "draft"
+  },
+  "objectives": [
+    {
+      "id": "A1-M02-O1",
+      "statement": "Apresentar nome, origem e profissão em frases simples.",
+      "competency": "speaking"
+    },
+    {
+      "id": "A1-M02-O2",
+      "statement": "Identificar informações pessoais explícitas em uma apresentação curta.",
+      "competency": "listening"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "heading",
+      "id": "b1",
+      "content": "Objectif"
+    },
+    {
+      "type": "text",
+      "id": "b2",
+      "content": "Você vai praticar uma apresentação curta. Observe o uso de je m'appelle, je viens de e je suis."
+    },
+    {
+      "type": "example",
+      "id": "b3",
+      "content": {
+        "fr": "Bonjour, je m'appelle Léa. Je viens de Lyon et je suis étudiante.",
+        "pt": "Olá, meu nome é Léa. Sou de Lyon e sou estudante."
+      }
+    },
+    {
+      "type": "speaking_task",
+      "id": "b4",
+      "content": {
+        "prompt": "Apresente-se em 4 a 5 frases.",
+        "rubric_id": "A1-SPEAK-INTRO"
+      }
+    },
+    {
+      "type": "summary",
+      "id": "b5",
+      "content": "Recupere as três estruturas sem consultar o exemplo."
+    }
+  ],
+  "assessment": {
+    "items": [
+      {
+        "item_id": "A1-M02-L07-Q1",
+        "type": "short_answer",
+        "objective_ids": [
+          "A1-M02-O1"
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Conteúdo autoral Français Academy",
+      "kind": "original"
+    }
+  ]
+}

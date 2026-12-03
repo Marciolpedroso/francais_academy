@@ -1,0 +1,29 @@
+{
+  "curriculum_version": "v1-source-preserved",
+  "levels": {
+    "A1": {
+      "modules": 10,
+      "lessons": 70
+    },
+    "A2": {
+      "modules": 11,
+      "lessons": 77
+    },
+    "B1": {
+      "modules": 12,
+      "lessons": 84
+    },
+    "B2": {
+      "modules": 12,
+      "lessons": 84
+    },
+    "C1": {
+      "modules": 12,
+      "lessons": 84
+    }
+  },
+  "total_modules": 57,
+  "total_lesson_topics": 399,
+  "lesson_status": "planned",
+  "traceability_status": "proposed_automatic_mapping_requires_human_review"
+}

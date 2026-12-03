@@ -1,0 +1,226 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://francais-academy.local/schemas/lesson.schema.json",
+  "title": "Français Academy Lesson",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "metadata",
+    "objectives",
+    "blocks",
+    "assessment",
+    "sources"
+  ],
+  "properties": {
+    "metadata": {
+      "type": "object",
+      "required": [
+        "id",
+        "version",
+        "level",
+        "module_id",
+        "title",
+        "status"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[A-C][12]-M[0-9]{2}-L[0-9]{2}$"
+        },
+        "version": {
+          "type": "string"
+        },
+        "level": {
+          "enum": [
+            "A1",
+            "A2",
+            "B1",
+            "B2",
+            "C1"
+          ]
+        },
+        "module_id": {
+          "type": "string"
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "estimated_minutes": {
+          "type": "integer",
+          "minimum": 5,
+          "maximum": 180
+        },
+        "status": {
+          "enum": [
+            "draft",
+            "review",
+            "approved",
+            "published",
+            "deprecated"
+          ]
+        }
+      },
+      "additionalProperties": true
+    },
+    "objectives": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "statement",
+          "competency"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "statement": {
+            "type": "string",
+            "minLength": 10
+          },
+          "competency": {
+            "enum": [
+              "listening",
+              "reading",
+              "speaking",
+              "writing",
+              "lexico_grammar",
+              "phonology",
+              "pragmatics"
+            ]
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    "blocks": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "type"
+        ],
+        "properties": {
+          "type": {
+            "enum": [
+              "heading",
+              "text",
+              "grammar_note",
+              "example",
+              "dialogue",
+              "vocabulary",
+              "table",
+              "callout",
+              "audio",
+              "image",
+              "video",
+              "exercise_ref",
+              "writing_task",
+              "speaking_task",
+              "summary",
+              "source"
+            ]
+          },
+          "id": {
+            "type": "string"
+          },
+          "content": {
+            "type": [
+              "string",
+              "object",
+              "array"
+            ]
+          },
+          "asset_id": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    "assessment": {
+      "type": "object",
+      "required": [
+        "items"
+      ],
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "item_id",
+              "type",
+              "objective_ids"
+            ],
+            "properties": {
+              "item_id": {
+                "type": "string"
+              },
+              "type": {
+                "type": "string"
+              },
+              "objective_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "rubric_id": {
+                "type": "string"
+              }
+            },
+            "additionalProperties": true
+          }
+        }
+      },
+      "additionalProperties": true
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "title",
+          "kind"
+        ],
+        "properties": {
+          "title": {
+            "type": "string"
+          },
+          "kind": {
+            "enum": [
+              "original",
+              "official",
+              "licensed",
+              "public_domain",
+              "reference"
+            ]
+          },
+          "url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "author": {
+            "type": "string"
+          },
+          "accessed_at": {
+            "type": "string",
+            "format": "date"
+          },
+          "license": {
+            "type": "string"
+          },
+          "attribution": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": true
+      }
+    }
+  }
+}

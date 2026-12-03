@@ -1,0 +1,2370 @@
+{
+  "schema_version": "1.0.0",
+  "course": "Français Academy",
+  "target_exam": "TEF Canada",
+  "target_nclc": 8,
+  "levels": [
+    {
+      "code": "A1",
+      "modules": [
+        {
+          "id": "A1-M01",
+          "title_fr": "Les sons et l’alphabet",
+          "lessons": [
+            {
+              "id": "A1-M01-L01",
+              "topic": "Alfabeto, nomes das letras e soletração",
+              "status": "planned"
+            },
+            {
+              "id": "A1-M01-L02",
+              "topic": "Fonemas e grafemas frequentes",
+              "status": "planned"
+            },
+            {
+              "id": "A1-M01-L03",
+              "topic": "Vogais orais e nasais: primeira sensibilização",
+              "status": "planned"
+            },
+            {
+              "id": "A1-M01-L04",
+              "topic": "Consoantes finais, acento e ritmo",
+              "status": "planned"
+            },
+            {
+              "id": "A1-M01-L05",
+              "topic": "Sons /y/, /u/, /ʁ/ e pares mínimos iniciais",
+              "status": "planned"
+            },
+            {
+              "id": "A1-M01-L06",
+              "topic": "Liaison e enchaînement introdutórios",
+              "status": "planned"
+            },
+            {
+              "id": "A1-M01-L07",
+              "topic": "Soletração de nomes, e-mails e endereços",
+              "status": "planned"
+            }
+          ]
+        },
+        {
+          "id": "A1-M02",
+          "title_fr": "Saluer et se présenter",
+          "lessons": [
+            {
+              "id": "A1-M02-L01",
+              "topic": "Saudações formais e informais",
+              "status": "planned"
+            },
+            {
+              "id": "A1-M02-L02",
+              "topic": "Pronomes pessoais sujeito",
+              "status": "planned"
+            },
+            {
+              "id": "A1-M02-L03",
+              "topic": "Être e avoir no presente",
+              "status": "planned"
+            },
+            {
+              "id": "A1-M02-L04",
+              "topic": "Países, nacionalidades e profissões",
+              "status": "planned"
+            },
+            {
+              "id": "A1-M02-L05",
+              "topic": "Perguntas com intonação e est-ce que",
+              "status": "planned"
+            },
+            {
+              "id": "A1-M02-L06",
+              "topic": "C’est, ce sont, il est, elle est",
+              "status": "planned"
+            },
+            {
+              "id": "A1-M02-L07",
+              "topic": "Apresentação pessoal oral e escrita",
+              "status": "planned"
+            }
+          ]
+        },
+        {
+          "id": "A1-M03",
+          "title_fr": "Noms, articles et adjectifs",
+          "lessons": [
+            {
+              "id": "A1-M03-L01",
+              "topic": "Gênero e número dos substantivos",
+              "status": "planned"
+            },
+            {
+              "id": "A1-M03-L02",
+              "topic": "Artigos definidos e indefinidos",
+              "status": "planned"
+            },
+            {
+              "id": "A1-M03-L03",
+              "topic": "Artigos contraídos introdutórios",
+              "status": "planned"
+            },
+            {
+              "id": "A1-M03-L04",
+              "topic": "Adjetivos qualificativos e concordância",
+              "status": "planned"
+            },
+            {
+              "id": "A1-M03-L05",
+              "topic": "Posição frequente dos adjetivos",
+              "status": "planned"
+            },
+            {
+              "id": "A1-M03-L06",
+              "topic": "C’est / ce sont + nome ou adjetivo",
+              "status": "planned"
+            },
+            {
+              "id": "A1-M03-L07",
+              "topic": "Descrição de pessoas e objetos",
+              "status": "planned"
+            }
+          ]
+        },
+        {
+          "id": "A1-M04",
+          "title_fr": "Nombres, dates et horaires",
+          "lessons": [
+            {
+              "id": "A1-M04-L01",
+              "topic": "Números cardinais",
+              "status": "planned"
+            },
+            {
+              "id": "A1-M04-L02",
+              "topic": "Números ordinais básicos",
+              "status": "planned"
+            },
+            {
+              "id": "A1-M04-L03",
+              "topic": "Dias, meses e estações",
+              "status": "planned"
+            },
+            {
+              "id": "A1-M04-L04",
+              "topic": "Data e idade",
+              "status": "planned"
+            },
+            {
+              "id": "A1-M04-L05",
+              "topic": "Horas e horários",
+              "status": "planned"
+            },
+            {
+              "id": "A1-M04-L06",
+              "topic": "Preço, telefone e quantidades",
+              "status": "planned"
+            },
+            {
+              "id": "A1-M04-L07",
+              "topic": "Marcar encontro e entender agenda",
+              "status": "planned"
+            }
+          ]
+        },
+        {
+          "id": "A1-M05",
+          "title_fr": "La vie quotidienne",
+          "lessons": [
+            {
+              "id": "A1-M05-L01",
+              "topic": "Verbos regulares -ER",
+              "status": "planned"
+            },
+            {
+              "id": "A1-M05-L02",
+              "topic": "Verbos aller, faire, prendre e venir",
+              "status": "planned"
+            },
+            {
+              "id": "A1-M05-L03",
+              "topic": "Presente de verbos frequentes",
+              "status": "planned"
+            },
+            {
+              "id": "A1-M05-L04",
+              "topic": "Negação ne…pas",
+              "status": "planned"
+            },
+            {
+              "id": "A1-M05-L05",
+              "topic": "Artigos partitivos introdutórios",
+              "status": "planned"
+            },
+            {
+              "id": "A1-M05-L06",
+              "topic": "Rotina e frequência",
+              "status": "planned"
+            },
+            {
+              "id": "A1-M05-L07",
+              "topic": "Descrever um dia típico",
+              "status": "planned"
+            }
+          ]
+        },
+        {
+          "id": "A1-M06",
+          "title_fr": "La famille et les relations",
+          "lessons": [
+            {
+              "id": "A1-M06-L01",
+              "topic": "Vocabulário familiar",
+              "status": "planned"
+            },
+            {
+              "id": "A1-M06-L02",
+              "topic": "Adjetivos possessivos",
+              "status": "planned"
+            },
+            {
+              "id": "A1-M06-L03",
+              "topic": "Pronomes tônicos",
+              "status": "planned"
+            },
+            {
+              "id": "A1-M06-L04",
+              "topic": "Plural e concordância",
+              "status": "planned"
+            },
+            {
+              "id": "A1-M06-L05",
+              "topic": "Descrição física e personalidade básica",
+              "status": "planned"
+            },
+            {
+              "id": "A1-M06-L06",
+              "topic": "Árvore genealógica e relações",
+              "status": "planned"
+            },
+            {
+              "id": "A1-M06-L07",
+              "topic": "Apresentar alguém",
+              "status": "planned"
+            }
+          ]
+        },
+        {
+          "id": "A1-M07",
+          "title_fr": "La ville et les déplacements",
+          "lessons": [
+            {
+              "id": "A1-M07-L01",
+              "topic": "Lugares da cidade",
+              "status": "planned"
+            },
+            {
+              "id": "A1-M07-L02",
+              "topic": "Preposições de lugar",
+              "status": "planned"
+            },
+            {
+              "id": "A1-M07-L03",
+              "topic": "Il y a / c’est",
+              "status": "planned"
+            },
+            {
+              "id": "A1-M07-L04",
+              "topic": "Aller + à / au / en / aux",
+              "status": "planned"
+            },
+            {
+              "id": "A1-M07-L05",
+              "topic": "Imperativo de sobrevivência",
+              "status": "planned"
+            },
+            {
+              "id": "A1-M07-L06",
+              "topic": "Perguntar e dar direções",
+              "status": "planned"
+            },
+            {
+              "id": "A1-M07-L07",
+              "topic": "Compreender placas e avisos",
+              "status": "planned"
+            }
+          ]
+        },
+        {
+          "id": "A1-M08",
+          "title_fr": "Manger et faire des achats",
+          "lessons": [
+            {
+              "id": "A1-M08-L01",
+              "topic": "Alimentos e refeições",
+              "status": "planned"
+            },
+            {
+              "id": "A1-M08-L02",
+              "topic": "Partitivos e quantidades",
+              "status": "planned"
+            },
+            {
+              "id": "A1-M08-L03",
+              "topic": "Vouloir, pouvoir, devoir",
+              "status": "planned"
+            },
+            {
+              "id": "A1-M08-L04",
+              "topic": "Demonstrativos ce/cet/cette/ces",
+              "status": "planned"
+            },
+            {
+              "id": "A1-M08-L05",
+              "topic": "Perguntar preço e quantidade",
+              "status": "planned"
+            },
+            {
+              "id": "A1-M08-L06",
+              "topic": "Vocabulário de lojas e restaurante",
+              "status": "planned"
+            },
+            {
+              "id": "A1-M08-L07",
+              "topic": "Pedir, comprar e pagar",
+              "status": "planned"
+            }
+          ]
+        },
+        {
+          "id": "A1-M09",
+          "title_fr": "Loisirs et préférences",
+          "lessons": [
+            {
+              "id": "A1-M09-L01",
+              "topic": "Aimer, adorer, préférer, détester",
+              "status": "planned"
+            },
+            {
+              "id": "A1-M09-L02",
+              "topic": "Faire de / jouer à",
+              "status": "planned"
+            },
+            {
+              "id": "A1-M09-L03",
+              "topic": "Infinitivo após verbos frequentes",
+              "status": "planned"
+            },
+            {
+              "id": "A1-M09-L04",
+              "topic": "Conectores et, mais, parce que",
+              "status": "planned"
+            },
+            {
+              "id": "A1-M09-L05",
+              "topic": "Convites e respostas",
+              "status": "planned"
+            },
+            {
+              "id": "A1-M09-L06",
+              "topic": "Tempo livre e atividades",
+              "status": "planned"
+            },
+            {
+              "id": "A1-M09-L07",
+              "topic": "Falar de gostos e preferências",
+              "status": "planned"
+            }
+          ]
+        },
+        {
+          "id": "A1-M10",
+          "title_fr": "Consolidation A1",
+          "lessons": [
+            {
+              "id": "A1-M10-L01",
+              "topic": "Revisão de presente e verbos essenciais",
+              "status": "planned"
+            },
+            {
+              "id": "A1-M10-L02",
+              "topic": "Revisão de artigos, gênero e concordância",
+              "status": "planned"
+            },
+            {
+              "id": "A1-M10-L03",
+              "topic": "Perguntas, negação e preposições",
+              "status": "planned"
+            },
+            {
+              "id": "A1-M10-L04",
+              "topic": "Reading e listening A1 cumulativos",
+              "status": "planned"
+            },
+            {
+              "id": "A1-M10-L05",
+              "topic": "Writing: apresentação e mensagem curta",
+              "status": "planned"
+            },
+            {
+              "id": "A1-M10-L06",
+              "topic": "Speaking: interação cotidiana",
+              "status": "planned"
+            },
+            {
+              "id": "A1-M10-L07",
+              "topic": "Avaliação integrada A1",
+              "status": "planned"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "A2",
+      "modules": [
+        {
+          "id": "A2-M01",
+          "title_fr": "Raconter au passé",
+          "lessons": [
+            {
+              "id": "A2-M01-L01",
+              "topic": "Passé composé com avoir",
+              "status": "planned"
+            },
+            {
+              "id": "A2-M01-L02",
+              "topic": "Passé composé com être",
+              "status": "planned"
+            },
+            {
+              "id": "A2-M01-L03",
+              "topic": "Particípio passado: formas frequentes",
+              "status": "planned"
+            },
+            {
+              "id": "A2-M01-L04",
+              "topic": "Negação e advérbios no passé composé",
+              "status": "planned"
+            },
+            {
+              "id": "A2-M01-L05",
+              "topic": "Marcadores temporais do passado",
+              "status": "planned"
+            },
+            {
+              "id": "A2-M01-L06",
+              "topic": "Introdução contrastiva ao imparfait",
+              "status": "planned"
+            },
+            {
+              "id": "A2-M01-L07",
+              "topic": "Narrar evento passado",
+              "status": "planned"
+            }
+          ]
+        },
+        {
+          "id": "A2-M02",
+          "title_fr": "Parler du futur et des projets",
+          "lessons": [
+            {
+              "id": "A2-M02-L01",
+              "topic": "Futur proche",
+              "status": "planned"
+            },
+            {
+              "id": "A2-M02-L02",
+              "topic": "Futur simple: formação e usos",
+              "status": "planned"
+            },
+            {
+              "id": "A2-M02-L03",
+              "topic": "Expressões de intenção e previsão",
+              "status": "planned"
+            },
+            {
+              "id": "A2-M02-L04",
+              "topic": "Espérer, penser, croire + futuro",
+              "status": "planned"
+            },
+            {
+              "id": "A2-M02-L05",
+              "topic": "Planejar viagem e projetos",
+              "status": "planned"
+            },
+            {
+              "id": "A2-M02-L06",
+              "topic": "Condições temporais simples",
+              "status": "planned"
+            },
+            {
+              "id": "A2-M02-L07",
+              "topic": "Apresentar planos",
+              "status": "planned"
+            }
+          ]
+        },
+        {
+          "id": "A2-M03",
+          "title_fr": "Décrire et comparer",
+          "lessons": [
+            {
+              "id": "A2-M03-L01",
+              "topic": "Imparfait descritivo",
+              "status": "planned"
+            },
+            {
+              "id": "A2-M03-L02",
+              "topic": "Comparativo de adjetivos e advérbios",
+              "status": "planned"
+            },
+            {
+              "id": "A2-M03-L03",
+              "topic": "Superlativo",
+              "status": "planned"
+            },
+            {
+              "id": "A2-M03-L04",
+              "topic": "Adjetivos e pronomes demonstrativos",
+              "status": "planned"
+            },
+            {
+              "id": "A2-M03-L05",
+              "topic": "Relativos qui e que",
+              "status": "planned"
+            },
+            {
+              "id": "A2-M03-L06",
+              "topic": "Descrição de lugares e experiências",
+              "status": "planned"
+            },
+            {
+              "id": "A2-M03-L07",
+              "topic": "Comparar opções",
+              "status": "planned"
+            }
+          ]
+        },
+        {
+          "id": "A2-M04",
+          "title_fr": "Pronoms et référence",
+          "lessons": [
+            {
+              "id": "A2-M04-L01",
+              "topic": "COD: me, te, le, la, nous, vous, les",
+              "status": "planned"
+            },
+            {
+              "id": "A2-M04-L02",
+              "topic": "COI: me, te, lui, nous, vous, leur",
+              "status": "planned"
+            },
+            {
+              "id": "A2-M04-L03",
+              "topic": "Ordem dos pronomes em frases simples",
+              "status": "planned"
+            },
+            {
+              "id": "A2-M04-L04",
+              "topic": "Y e en introdutórios",
+              "status": "planned"
+            },
+            {
+              "id": "A2-M04-L05",
+              "topic": "Pronomes tônicos e preposições",
+              "status": "planned"
+            },
+            {
+              "id": "A2-M04-L06",
+              "topic": "Referência e coesão",
+              "status": "planned"
+            },
+            {
+              "id": "A2-M04-L07",
+              "topic": "Reformular evitando repetição",
+              "status": "planned"
+            }
+          ]
+        },
+        {
+          "id": "A2-M05",
+          "title_fr": "Vie pratique et services",
+          "lessons": [
+            {
+              "id": "A2-M05-L01",
+              "topic": "Vocabulário de saúde",
+              "status": "planned"
+            },
+            {
+              "id": "A2-M05-L02",
+              "topic": "Corpo, sintomas e recomendações",
+              "status": "planned"
+            },
+            {
+              "id": "A2-M05-L03",
+              "topic": "Imperativo afirmativo e negativo",
+              "status": "planned"
+            },
+            {
+              "id": "A2-M05-L04",
+              "topic": "Devoir, pouvoir, il faut",
+              "status": "planned"
+            },
+            {
+              "id": "A2-M05-L05",
+              "topic": "Serviços públicos e administrativos",
+              "status": "planned"
+            },
+            {
+              "id": "A2-M05-L06",
+              "topic": "Formular reclamação simples",
+              "status": "planned"
+            },
+            {
+              "id": "A2-M05-L07",
+              "topic": "Interação em situações práticas",
+              "status": "planned"
+            }
+          ]
+        },
+        {
+          "id": "A2-M06",
+          "title_fr": "Voyages et mobilité",
+          "lessons": [
+            {
+              "id": "A2-M06-L01",
+              "topic": "Transporte e hospedagem",
+              "status": "planned"
+            },
+            {
+              "id": "A2-M06-L02",
+              "topic": "Preposições geográficas",
+              "status": "planned"
+            },
+            {
+              "id": "A2-M06-L03",
+              "topic": "Pronomes relativos où",
+              "status": "planned"
+            },
+            {
+              "id": "A2-M06-L04",
+              "topic": "Passé composé em relatos de viagem",
+              "status": "planned"
+            },
+            {
+              "id": "A2-M06-L05",
+              "topic": "Perguntar informação e resolver imprevisto",
+              "status": "planned"
+            },
+            {
+              "id": "A2-M06-L06",
+              "topic": "Avisos e horários",
+              "status": "planned"
+            },
+            {
+              "id": "A2-M06-L07",
+              "topic": "Relatar uma viagem",
+              "status": "planned"
+            }
+          ]
+        },
+        {
+          "id": "A2-M07",
+          "title_fr": "Travail et études",
+          "lessons": [
+            {
+              "id": "A2-M07-L01",
+              "topic": "Profissões e ambiente de trabalho",
+              "status": "planned"
+            },
+            {
+              "id": "A2-M07-L02",
+              "topic": "Rotina profissional",
+              "status": "planned"
+            },
+            {
+              "id": "A2-M07-L03",
+              "topic": "Pronomes possessivos",
+              "status": "planned"
+            },
+            {
+              "id": "A2-M07-L04",
+              "topic": "Expressar obrigação e permissão",
+              "status": "planned"
+            },
+            {
+              "id": "A2-M07-L05",
+              "topic": "E-mails simples formais",
+              "status": "planned"
+            },
+            {
+              "id": "A2-M07-L06",
+              "topic": "Entrevista básica",
+              "status": "planned"
+            },
+            {
+              "id": "A2-M07-L07",
+              "topic": "Descrever experiência e planos",
+              "status": "planned"
+            }
+          ]
+        },
+        {
+          "id": "A2-M08",
+          "title_fr": "Médias et communication",
+          "lessons": [
+            {
+              "id": "A2-M08-L01",
+              "topic": "Vocabulário de mídia",
+              "status": "planned"
+            },
+            {
+              "id": "A2-M08-L02",
+              "topic": "Falar sobre frequência e hábitos",
+              "status": "planned"
+            },
+            {
+              "id": "A2-M08-L03",
+              "topic": "Conectores temporels",
+              "status": "planned"
+            },
+            {
+              "id": "A2-M08-L04",
+              "topic": "Discurso reportado introdutório",
+              "status": "planned"
+            },
+            {
+              "id": "A2-M08-L05",
+              "topic": "Compreender mensagens e anúncios",
+              "status": "planned"
+            },
+            {
+              "id": "A2-M08-L06",
+              "topic": "Opinião simples sobre mídia",
+              "status": "planned"
+            },
+            {
+              "id": "A2-M08-L07",
+              "topic": "Resumo curto",
+              "status": "planned"
+            }
+          ]
+        },
+        {
+          "id": "A2-M09",
+          "title_fr": "Relations et société",
+          "lessons": [
+            {
+              "id": "A2-M09-L01",
+              "topic": "Convites, conselhos e sugestões",
+              "status": "planned"
+            },
+            {
+              "id": "A2-M09-L02",
+              "topic": "Condicional de polidez introdutório",
+              "status": "planned"
+            },
+            {
+              "id": "A2-M09-L03",
+              "topic": "Expressões de causa e consequência",
+              "status": "planned"
+            },
+            {
+              "id": "A2-M09-L04",
+              "topic": "Pronomes indefinidos frequentes",
+              "status": "planned"
+            },
+            {
+              "id": "A2-M09-L05",
+              "topic": "Conflitos e soluções",
+              "status": "planned"
+            },
+            {
+              "id": "A2-M09-L06",
+              "topic": "Descrever experiência social",
+              "status": "planned"
+            },
+            {
+              "id": "A2-M09-L07",
+              "topic": "Argumentar em situações familiares",
+              "status": "planned"
+            }
+          ]
+        },
+        {
+          "id": "A2-M10",
+          "title_fr": "Écrit fonctionnel",
+          "lessons": [
+            {
+              "id": "A2-M10-L01",
+              "topic": "Mensagem, e-mail e formulário",
+              "status": "planned"
+            },
+            {
+              "id": "A2-M10-L02",
+              "topic": "Narrativa curta",
+              "status": "planned"
+            },
+            {
+              "id": "A2-M10-L03",
+              "topic": "Descrição de experiência",
+              "status": "planned"
+            },
+            {
+              "id": "A2-M10-L04",
+              "topic": "Conectores básicos de organização",
+              "status": "planned"
+            },
+            {
+              "id": "A2-M10-L05",
+              "topic": "Pontuação e registro",
+              "status": "planned"
+            },
+            {
+              "id": "A2-M10-L06",
+              "topic": "Revisão de erros frequentes",
+              "status": "planned"
+            },
+            {
+              "id": "A2-M10-L07",
+              "topic": "Produção escrita A2",
+              "status": "planned"
+            }
+          ]
+        },
+        {
+          "id": "A2-M11",
+          "title_fr": "Consolidation A2",
+          "lessons": [
+            {
+              "id": "A2-M11-L01",
+              "topic": "Revisão de tempos verbais",
+              "status": "planned"
+            },
+            {
+              "id": "A2-M11-L02",
+              "topic": "Revisão de pronomes",
+              "status": "planned"
+            },
+            {
+              "id": "A2-M11-L03",
+              "topic": "Leitura funcional e informativa",
+              "status": "planned"
+            },
+            {
+              "id": "A2-M11-L04",
+              "topic": "Listening de diálogos cotidianos",
+              "status": "planned"
+            },
+            {
+              "id": "A2-M11-L05",
+              "topic": "Speaking de situações práticas",
+              "status": "planned"
+            },
+            {
+              "id": "A2-M11-L06",
+              "topic": "Writing de narrativa e e-mail",
+              "status": "planned"
+            },
+            {
+              "id": "A2-M11-L07",
+              "topic": "Avaliação integrada A2",
+              "status": "planned"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "B1",
+      "modules": [
+        {
+          "id": "B1-M01",
+          "title_fr": "Temps du passé et récit",
+          "lessons": [
+            {
+              "id": "B1-M01-L01",
+              "topic": "Imparfait versus passé composé",
+              "status": "planned"
+            },
+            {
+              "id": "B1-M01-L02",
+              "topic": "Plus-que-parfait",
+              "status": "planned"
+            },
+            {
+              "id": "B1-M01-L03",
+              "topic": "Concordância do particípio com être",
+              "status": "planned"
+            },
+            {
+              "id": "B1-M01-L04",
+              "topic": "Marcadores temporais e aspecto",
+              "status": "planned"
+            },
+            {
+              "id": "B1-M01-L05",
+              "topic": "Organizar narrativa complexa",
+              "status": "planned"
+            },
+            {
+              "id": "B1-M01-L06",
+              "topic": "Relatar incidente e experiência",
+              "status": "planned"
+            },
+            {
+              "id": "B1-M01-L07",
+              "topic": "Revisão e produção narrativa",
+              "status": "planned"
+            }
+          ]
+        },
+        {
+          "id": "B1-M02",
+          "title_fr": "Futur, conditionnel et hypothèses",
+          "lessons": [
+            {
+              "id": "B1-M02-L01",
+              "topic": "Futur simple aprofundado",
+              "status": "planned"
+            },
+            {
+              "id": "B1-M02-L02",
+              "topic": "Conditionnel présent",
+              "status": "planned"
+            },
+            {
+              "id": "B1-M02-L03",
+              "topic": "Conditionnel passé",
+              "status": "planned"
+            },
+            {
+              "id": "B1-M02-L04",
+              "topic": "Si + présent/futur",
+              "status": "planned"
+            },
+            {
+              "id": "B1-M02-L05",
+              "topic": "Si + imparfait/conditionnel",
+              "status": "planned"
+            },
+            {
+              "id": "B1-M02-L06",
+              "topic": "Expressar hipótese, desejo e arrependimento",
+              "status": "planned"
+            },
+            {
+              "id": "B1-M02-L07",
+              "topic": "Resolver cenários hipotéticos",
+              "status": "planned"
+            }
+          ]
+        },
+        {
+          "id": "B1-M03",
+          "title_fr": "Subjonctif présent",
+          "lessons": [
+            {
+              "id": "B1-M03-L01",
+              "topic": "Formação regular e irregular frequente",
+              "status": "planned"
+            },
+            {
+              "id": "B1-M03-L02",
+              "topic": "Il faut que, bien que, pour que",
+              "status": "planned"
+            },
+            {
+              "id": "B1-M03-L03",
+              "topic": "Desejo, necessidade e emoção",
+              "status": "planned"
+            },
+            {
+              "id": "B1-M03-L04",
+              "topic": "Indicatif ou subjonctif: contraste",
+              "status": "planned"
+            },
+            {
+              "id": "B1-M03-L05",
+              "topic": "Negação e dúvida",
+              "status": "planned"
+            },
+            {
+              "id": "B1-M03-L06",
+              "topic": "Subjonctif em argumentação",
+              "status": "planned"
+            },
+            {
+              "id": "B1-M03-L07",
+              "topic": "Produção contextualizada",
+              "status": "planned"
+            }
+          ]
+        },
+        {
+          "id": "B1-M04",
+          "title_fr": "Pronoms et propositions relatives",
+          "lessons": [
+            {
+              "id": "B1-M04-L01",
+              "topic": "Qui, que, où, dont",
+              "status": "planned"
+            },
+            {
+              "id": "B1-M04-L02",
+              "topic": "Lequel e formas contraídas",
+              "status": "planned"
+            },
+            {
+              "id": "B1-M04-L03",
+              "topic": "Y e en em contextos variados",
+              "status": "planned"
+            },
+            {
+              "id": "B1-M04-L04",
+              "topic": "Duplo pronome: ordem",
+              "status": "planned"
+            },
+            {
+              "id": "B1-M04-L05",
+              "topic": "Relativas explicativas e restritivas",
+              "status": "planned"
+            },
+            {
+              "id": "B1-M04-L06",
+              "topic": "Coesão referencial",
+              "status": "planned"
+            },
+            {
+              "id": "B1-M04-L07",
+              "topic": "Reescrita e precisão",
+              "status": "planned"
+            }
+          ]
+        },
+        {
+          "id": "B1-M05",
+          "title_fr": "Discours rapporté et voix",
+          "lessons": [
+            {
+              "id": "B1-M05-L01",
+              "topic": "Discurso direto e indireto",
+              "status": "planned"
+            },
+            {
+              "id": "B1-M05-L02",
+              "topic": "Concordância de tempos introdutória",
+              "status": "planned"
+            },
+            {
+              "id": "B1-M05-L03",
+              "topic": "Pronomes e advérbios de referência",
+              "status": "planned"
+            },
+            {
+              "id": "B1-M05-L04",
+              "topic": "Voz passiva",
+              "status": "planned"
+            },
+            {
+              "id": "B1-M05-L05",
+              "topic": "Construções impessoais",
+              "status": "planned"
+            },
+            {
+              "id": "B1-M05-L06",
+              "topic": "Relatar fala e notícia",
+              "status": "planned"
+            },
+            {
+              "id": "B1-M05-L07",
+              "topic": "Transformação de enunciados",
+              "status": "planned"
+            }
+          ]
+        },
+        {
+          "id": "B1-M06",
+          "title_fr": "Argumenter et exprimer son opinion",
+          "lessons": [
+            {
+              "id": "B1-M06-L01",
+              "topic": "Concordar e discordar com nuance",
+              "status": "planned"
+            },
+            {
+              "id": "B1-M06-L02",
+              "topic": "Causa, consequência e oposição",
+              "status": "planned"
+            },
+            {
+              "id": "B1-M06-L03",
+              "topic": "Conectores de organização",
+              "status": "planned"
+            },
+            {
+              "id": "B1-M06-L04",
+              "topic": "Exemplos e justificativas",
+              "status": "planned"
+            },
+            {
+              "id": "B1-M06-L05",
+              "topic": "Estrutura de parágrafo argumentativo",
+              "status": "planned"
+            },
+            {
+              "id": "B1-M06-L06",
+              "topic": "Debate sobre tema social",
+              "status": "planned"
+            },
+            {
+              "id": "B1-M06-L07",
+              "topic": "Texto de opinião B1",
+              "status": "planned"
+            }
+          ]
+        },
+        {
+          "id": "B1-M07",
+          "title_fr": "Société et actualité",
+          "lessons": [
+            {
+              "id": "B1-M07-L01",
+              "topic": "Ler notícias e identificar ideia central",
+              "status": "planned"
+            },
+            {
+              "id": "B1-M07-L02",
+              "topic": "Vocabulário de sociedade",
+              "status": "planned"
+            },
+            {
+              "id": "B1-M07-L03",
+              "topic": "Educação e trabalho",
+              "status": "planned"
+            },
+            {
+              "id": "B1-M07-L04",
+              "topic": "Meio ambiente e consumo",
+              "status": "planned"
+            },
+            {
+              "id": "B1-M07-L05",
+              "topic": "Tecnologia e vida cotidiana",
+              "status": "planned"
+            },
+            {
+              "id": "B1-M07-L06",
+              "topic": "Distinguir fato e opinião",
+              "status": "planned"
+            },
+            {
+              "id": "B1-M07-L07",
+              "topic": "Resumo e comentário",
+              "status": "planned"
+            }
+          ]
+        },
+        {
+          "id": "B1-M08",
+          "title_fr": "Communication professionnelle",
+          "lessons": [
+            {
+              "id": "B1-M08-L01",
+              "topic": "E-mail formal e informal",
+              "status": "planned"
+            },
+            {
+              "id": "B1-M08-L02",
+              "topic": "Solicitações e reclamações",
+              "status": "planned"
+            },
+            {
+              "id": "B1-M08-L03",
+              "topic": "Reuniões e compromissos",
+              "status": "planned"
+            },
+            {
+              "id": "B1-M08-L04",
+              "topic": "Entrevista de emprego",
+              "status": "planned"
+            },
+            {
+              "id": "B1-M08-L05",
+              "topic": "Explicar problema e solução",
+              "status": "planned"
+            },
+            {
+              "id": "B1-M08-L06",
+              "topic": "Registro e polidez",
+              "status": "planned"
+            },
+            {
+              "id": "B1-M08-L07",
+              "topic": "Simulação profissional",
+              "status": "planned"
+            }
+          ]
+        },
+        {
+          "id": "B1-M09",
+          "title_fr": "Compréhension orale B1",
+          "lessons": [
+            {
+              "id": "B1-M09-L01",
+              "topic": "Identificar tema e intenção",
+              "status": "planned"
+            },
+            {
+              "id": "B1-M09-L02",
+              "topic": "Extrair informação específica",
+              "status": "planned"
+            },
+            {
+              "id": "B1-M09-L03",
+              "topic": "Reconhecer conectores orais",
+              "status": "planned"
+            },
+            {
+              "id": "B1-M09-L04",
+              "topic": "Compreender fala espontânea clara",
+              "status": "planned"
+            },
+            {
+              "id": "B1-M09-L05",
+              "topic": "Inferir atitude e opinião",
+              "status": "planned"
+            },
+            {
+              "id": "B1-M09-L06",
+              "topic": "Tomar notas úteis",
+              "status": "planned"
+            },
+            {
+              "id": "B1-M09-L07",
+              "topic": "Treino com áudio autêntico adaptado",
+              "status": "planned"
+            }
+          ]
+        },
+        {
+          "id": "B1-M10",
+          "title_fr": "Compréhension écrite B1",
+          "lessons": [
+            {
+              "id": "B1-M10-L01",
+              "topic": "Estratégias de leitura global",
+              "status": "planned"
+            },
+            {
+              "id": "B1-M10-L02",
+              "topic": "Localizar informação",
+              "status": "planned"
+            },
+            {
+              "id": "B1-M10-L03",
+              "topic": "Inferir vocabulário pelo contexto",
+              "status": "planned"
+            },
+            {
+              "id": "B1-M10-L04",
+              "topic": "Reconhecer estrutura textual",
+              "status": "planned"
+            },
+            {
+              "id": "B1-M10-L05",
+              "topic": "Identificar argumento e exemplo",
+              "status": "planned"
+            },
+            {
+              "id": "B1-M10-L06",
+              "topic": "Ler instruções e textos informativos",
+              "status": "planned"
+            },
+            {
+              "id": "B1-M10-L07",
+              "topic": "Questões integradas",
+              "status": "planned"
+            }
+          ]
+        },
+        {
+          "id": "B1-M11",
+          "title_fr": "Production écrite et orale B1",
+          "lessons": [
+            {
+              "id": "B1-M11-L01",
+              "topic": "Narrativa organizada",
+              "status": "planned"
+            },
+            {
+              "id": "B1-M11-L02",
+              "topic": "E-mail e carta argumentativa",
+              "status": "planned"
+            },
+            {
+              "id": "B1-M11-L03",
+              "topic": "Expor opinião com justificativa",
+              "status": "planned"
+            },
+            {
+              "id": "B1-M11-L04",
+              "topic": "Apresentação oral estruturada",
+              "status": "planned"
+            },
+            {
+              "id": "B1-M11-L05",
+              "topic": "Interação e pedido de esclarecimento",
+              "status": "planned"
+            },
+            {
+              "id": "B1-M11-L06",
+              "topic": "Autocorreção e revisão",
+              "status": "planned"
+            },
+            {
+              "id": "B1-M11-L07",
+              "topic": "Portfólio B1",
+              "status": "planned"
+            }
+          ]
+        },
+        {
+          "id": "B1-M12",
+          "title_fr": "Consolidation B1",
+          "lessons": [
+            {
+              "id": "B1-M12-L01",
+              "topic": "Revisão gramatical cumulativa",
+              "status": "planned"
+            },
+            {
+              "id": "B1-M12-L02",
+              "topic": "Vocabulário e expressões B1",
+              "status": "planned"
+            },
+            {
+              "id": "B1-M12-L03",
+              "topic": "Listening integrado",
+              "status": "planned"
+            },
+            {
+              "id": "B1-M12-L04",
+              "topic": "Reading integrado",
+              "status": "planned"
+            },
+            {
+              "id": "B1-M12-L05",
+              "topic": "Writing cronometrado",
+              "status": "planned"
+            },
+            {
+              "id": "B1-M12-L06",
+              "topic": "Speaking cronometrado",
+              "status": "planned"
+            },
+            {
+              "id": "B1-M12-L07",
+              "topic": "Avaliação integrada B1",
+              "status": "planned"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "B2",
+      "modules": [
+        {
+          "id": "B2-M01",
+          "title_fr": "Maîtrise des temps et modes",
+          "lessons": [
+            {
+              "id": "B2-M01-L01",
+              "topic": "Subjonctif: usos e restrições",
+              "status": "planned"
+            },
+            {
+              "id": "B2-M01-L02",
+              "topic": "Indicatif/subjonctif em orações complexas",
+              "status": "planned"
+            },
+            {
+              "id": "B2-M01-L03",
+              "topic": "Conditionnel e hipóteses irreais",
+              "status": "planned"
+            },
+            {
+              "id": "B2-M01-L04",
+              "topic": "Concordância de tempos",
+              "status": "planned"
+            },
+            {
+              "id": "B2-M01-L05",
+              "topic": "Passé simple: reconhecimento de leitura",
+              "status": "planned"
+            },
+            {
+              "id": "B2-M01-L06",
+              "topic": "Infinitivo passado e gérondif",
+              "status": "planned"
+            },
+            {
+              "id": "B2-M01-L07",
+              "topic": "Precisão temporal em textos",
+              "status": "planned"
+            }
+          ]
+        },
+        {
+          "id": "B2-M02",
+          "title_fr": "Syntaxe complexe",
+          "lessons": [
+            {
+              "id": "B2-M02-L01",
+              "topic": "Voz passiva e transformação",
+              "status": "planned"
+            },
+            {
+              "id": "B2-M02-L02",
+              "topic": "Ênfase: mise en relief",
+              "status": "planned"
+            },
+            {
+              "id": "B2-M02-L03",
+              "topic": "Nominalização",
+              "status": "planned"
+            },
+            {
+              "id": "B2-M02-L04",
+              "topic": "Orações subordinadas",
+              "status": "planned"
+            },
+            {
+              "id": "B2-M02-L05",
+              "topic": "Participiais e infinitivas",
+              "status": "planned"
+            },
+            {
+              "id": "B2-M02-L06",
+              "topic": "Construções impessoais",
+              "status": "planned"
+            },
+            {
+              "id": "B2-M02-L07",
+              "topic": "Reescrita sintática",
+              "status": "planned"
+            }
+          ]
+        },
+        {
+          "id": "B2-M03",
+          "title_fr": "Connecteurs et cohésion",
+          "lessons": [
+            {
+              "id": "B2-M03-L01",
+              "topic": "Oposição e concessão",
+              "status": "planned"
+            },
+            {
+              "id": "B2-M03-L02",
+              "topic": "Causa e consequência avançadas",
+              "status": "planned"
+            },
+            {
+              "id": "B2-M03-L03",
+              "topic": "Condição e finalidade",
+              "status": "planned"
+            },
+            {
+              "id": "B2-M03-L04",
+              "topic": "Conectores de conclusão",
+              "status": "planned"
+            },
+            {
+              "id": "B2-M03-L05",
+              "topic": "Progressão temática",
+              "status": "planned"
+            },
+            {
+              "id": "B2-M03-L06",
+              "topic": "Anáfora e catáfora",
+              "status": "planned"
+            },
+            {
+              "id": "B2-M03-L07",
+              "topic": "Coesão de ensaio",
+              "status": "planned"
+            }
+          ]
+        },
+        {
+          "id": "B2-M04",
+          "title_fr": "Lexique et précision",
+          "lessons": [
+            {
+              "id": "B2-M04-L01",
+              "topic": "Sinonímia e diferenças de registro",
+              "status": "planned"
+            },
+            {
+              "id": "B2-M04-L02",
+              "topic": "Falsos cognatos português-francês",
+              "status": "planned"
+            },
+            {
+              "id": "B2-M04-L03",
+              "topic": "Collocations e combinações lexicais",
+              "status": "planned"
+            },
+            {
+              "id": "B2-M04-L04",
+              "topic": "Derivação e famílias de palavras",
+              "status": "planned"
+            },
+            {
+              "id": "B2-M04-L05",
+              "topic": "Polissemia e conotação",
+              "status": "planned"
+            },
+            {
+              "id": "B2-M04-L06",
+              "topic": "Expressões idiomáticas frequentes",
+              "status": "planned"
+            },
+            {
+              "id": "B2-M04-L07",
+              "topic": "Escolha lexical precisa",
+              "status": "planned"
+            }
+          ]
+        },
+        {
+          "id": "B2-M05",
+          "title_fr": "Argumentation structurée",
+          "lessons": [
+            {
+              "id": "B2-M05-L01",
+              "topic": "Tese, antítese e síntese",
+              "status": "planned"
+            },
+            {
+              "id": "B2-M05-L02",
+              "topic": "Construir argumento e contra-argumento",
+              "status": "planned"
+            },
+            {
+              "id": "B2-M05-L03",
+              "topic": "Exemplificação e evidência",
+              "status": "planned"
+            },
+            {
+              "id": "B2-M05-L04",
+              "topic": "Concessão e refutação",
+              "status": "planned"
+            },
+            {
+              "id": "B2-M05-L05",
+              "topic": "Falácias e consistência",
+              "status": "planned"
+            },
+            {
+              "id": "B2-M05-L06",
+              "topic": "Conclusão persuasiva",
+              "status": "planned"
+            },
+            {
+              "id": "B2-M05-L07",
+              "topic": "Debate estruturado",
+              "status": "planned"
+            }
+          ]
+        },
+        {
+          "id": "B2-M06",
+          "title_fr": "Médias et analyse critique",
+          "lessons": [
+            {
+              "id": "B2-M06-L01",
+              "topic": "Reportagem e editorial",
+              "status": "planned"
+            },
+            {
+              "id": "B2-M06-L02",
+              "topic": "Entrevista e debate",
+              "status": "planned"
+            },
+            {
+              "id": "B2-M06-L03",
+              "topic": "Identificar enquadramento",
+              "status": "planned"
+            },
+            {
+              "id": "B2-M06-L04",
+              "topic": "Separar fato, opinião e inferência",
+              "status": "planned"
+            },
+            {
+              "id": "B2-M06-L05",
+              "topic": "Avaliar confiabilidade de fonte",
+              "status": "planned"
+            },
+            {
+              "id": "B2-M06-L06",
+              "topic": "Resumo crítico",
+              "status": "planned"
+            },
+            {
+              "id": "B2-M06-L07",
+              "topic": "Análise comparativa",
+              "status": "planned"
+            }
+          ]
+        },
+        {
+          "id": "B2-M07",
+          "title_fr": "Société, économie et environnement",
+          "lessons": [
+            {
+              "id": "B2-M07-L01",
+              "topic": "Desigualdade e políticas públicas",
+              "status": "planned"
+            },
+            {
+              "id": "B2-M07-L02",
+              "topic": "Economia e consumo",
+              "status": "planned"
+            },
+            {
+              "id": "B2-M07-L03",
+              "topic": "Sustentabilidade",
+              "status": "planned"
+            },
+            {
+              "id": "B2-M07-L04",
+              "topic": "Ciência e tecnologia",
+              "status": "planned"
+            },
+            {
+              "id": "B2-M07-L05",
+              "topic": "Cultura e identidade",
+              "status": "planned"
+            },
+            {
+              "id": "B2-M07-L06",
+              "topic": "Trabalho e transformações sociais",
+              "status": "planned"
+            },
+            {
+              "id": "B2-M07-L07",
+              "topic": "Debate temático",
+              "status": "planned"
+            }
+          ]
+        },
+        {
+          "id": "B2-M08",
+          "title_fr": "Communication professionnelle avancée",
+          "lessons": [
+            {
+              "id": "B2-M08-L01",
+              "topic": "Apresentação de proposta",
+              "status": "planned"
+            },
+            {
+              "id": "B2-M08-L02",
+              "topic": "Negociação e persuasão",
+              "status": "planned"
+            },
+            {
+              "id": "B2-M08-L03",
+              "topic": "Reunião e tomada de decisão",
+              "status": "planned"
+            },
+            {
+              "id": "B2-M08-L04",
+              "topic": "E-mail profissional complexo",
+              "status": "planned"
+            },
+            {
+              "id": "B2-M08-L05",
+              "topic": "Relatório e recomendação",
+              "status": "planned"
+            },
+            {
+              "id": "B2-M08-L06",
+              "topic": "Desacordo diplomático",
+              "status": "planned"
+            },
+            {
+              "id": "B2-M08-L07",
+              "topic": "Simulação profissional",
+              "status": "planned"
+            }
+          ]
+        },
+        {
+          "id": "B2-M09",
+          "title_fr": "Compréhension orale B2",
+          "lessons": [
+            {
+              "id": "B2-M09-L01",
+              "topic": "Discurso espontâneo e ritmo natural",
+              "status": "planned"
+            },
+            {
+              "id": "B2-M09-L02",
+              "topic": "Sotaques e variação francófona",
+              "status": "planned"
+            },
+            {
+              "id": "B2-M09-L03",
+              "topic": "Inferência de implícitos",
+              "status": "planned"
+            },
+            {
+              "id": "B2-M09-L04",
+              "topic": "Ironia e atitude",
+              "status": "planned"
+            },
+            {
+              "id": "B2-M09-L05",
+              "topic": "Debate com múltiplos interlocutores",
+              "status": "planned"
+            },
+            {
+              "id": "B2-M09-L06",
+              "topic": "Tomada de notas seletiva",
+              "status": "planned"
+            },
+            {
+              "id": "B2-M09-L07",
+              "topic": "Listening cronometrado",
+              "status": "planned"
+            }
+          ]
+        },
+        {
+          "id": "B2-M10",
+          "title_fr": "Compréhension écrite B2",
+          "lessons": [
+            {
+              "id": "B2-M10-L01",
+              "topic": "Textos longos e densos",
+              "status": "planned"
+            },
+            {
+              "id": "B2-M10-L02",
+              "topic": "Inferência e pressupostos",
+              "status": "planned"
+            },
+            {
+              "id": "B2-M10-L03",
+              "topic": "Referência pronominal complexa",
+              "status": "planned"
+            },
+            {
+              "id": "B2-M10-L04",
+              "topic": "Estrutura argumentativa",
+              "status": "planned"
+            },
+            {
+              "id": "B2-M10-L05",
+              "topic": "Vocabulário abstrato pelo contexto",
+              "status": "planned"
+            },
+            {
+              "id": "B2-M10-L06",
+              "topic": "Comparação de fontes",
+              "status": "planned"
+            },
+            {
+              "id": "B2-M10-L07",
+              "topic": "Reading cronometrado",
+              "status": "planned"
+            }
+          ]
+        },
+        {
+          "id": "B2-M11",
+          "title_fr": "Production écrite et orale B2",
+          "lessons": [
+            {
+              "id": "B2-M11-L01",
+              "topic": "Ensaio argumentativo",
+              "status": "planned"
+            },
+            {
+              "id": "B2-M11-L02",
+              "topic": "Síntese de documentos",
+              "status": "planned"
+            },
+            {
+              "id": "B2-M11-L03",
+              "topic": "Carta formal de reclamação",
+              "status": "planned"
+            },
+            {
+              "id": "B2-M11-L04",
+              "topic": "Apresentação e defesa de proposta",
+              "status": "planned"
+            },
+            {
+              "id": "B2-M11-L05",
+              "topic": "Debate e resposta a objeções",
+              "status": "planned"
+            },
+            {
+              "id": "B2-M11-L06",
+              "topic": "Fluência e precisão",
+              "status": "planned"
+            },
+            {
+              "id": "B2-M11-L07",
+              "topic": "Portfólio B2",
+              "status": "planned"
+            }
+          ]
+        },
+        {
+          "id": "B2-M12",
+          "title_fr": "Consolidation B2",
+          "lessons": [
+            {
+              "id": "B2-M12-L01",
+              "topic": "Auditoria de lacunas gramaticais",
+              "status": "planned"
+            },
+            {
+              "id": "B2-M12-L02",
+              "topic": "Auditoria lexical",
+              "status": "planned"
+            },
+            {
+              "id": "B2-M12-L03",
+              "topic": "Listening integrado",
+              "status": "planned"
+            },
+            {
+              "id": "B2-M12-L04",
+              "topic": "Reading integrado",
+              "status": "planned"
+            },
+            {
+              "id": "B2-M12-L05",
+              "topic": "Writing com limite de tempo",
+              "status": "planned"
+            },
+            {
+              "id": "B2-M12-L06",
+              "topic": "Speaking com limite de tempo",
+              "status": "planned"
+            },
+            {
+              "id": "B2-M12-L07",
+              "topic": "Avaliação integrada B2",
+              "status": "planned"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "C1",
+      "modules": [
+        {
+          "id": "C1-M01",
+          "title_fr": "Grammaire et précision avancées",
+          "lessons": [
+            {
+              "id": "C1-M01-L01",
+              "topic": "Subordinação complexa",
+              "status": "planned"
+            },
+            {
+              "id": "C1-M01-L02",
+              "topic": "Concordância e modos em contextos sutis",
+              "status": "planned"
+            },
+            {
+              "id": "C1-M01-L03",
+              "topic": "Inversão e ordem marcada",
+              "status": "planned"
+            },
+            {
+              "id": "C1-M01-L04",
+              "topic": "Elipse e estruturas reduzidas",
+              "status": "planned"
+            },
+            {
+              "id": "C1-M01-L05",
+              "topic": "Nominalização avançada",
+              "status": "planned"
+            },
+            {
+              "id": "C1-M01-L06",
+              "topic": "Pontuação e sintaxe de período longo",
+              "status": "planned"
+            },
+            {
+              "id": "C1-M01-L07",
+              "topic": "Edição de precisão",
+              "status": "planned"
+            }
+          ]
+        },
+        {
+          "id": "C1-M02",
+          "title_fr": "Registres et pragmatique",
+          "lessons": [
+            {
+              "id": "C1-M02-L01",
+              "topic": "Formal, neutro, familiar e coloquial",
+              "status": "planned"
+            },
+            {
+              "id": "C1-M02-L02",
+              "topic": "Polidez e mitigação",
+              "status": "planned"
+            },
+            {
+              "id": "C1-M02-L03",
+              "topic": "Implicatura e pressuposição",
+              "status": "planned"
+            },
+            {
+              "id": "C1-M02-L04",
+              "topic": "Atos de fala indiretos",
+              "status": "planned"
+            },
+            {
+              "id": "C1-M02-L05",
+              "topic": "Adequação ao interlocutor",
+              "status": "planned"
+            },
+            {
+              "id": "C1-M02-L06",
+              "topic": "Variação regional e sociolinguística",
+              "status": "planned"
+            },
+            {
+              "id": "C1-M02-L07",
+              "topic": "Reformulação pragmática",
+              "status": "planned"
+            }
+          ]
+        },
+        {
+          "id": "C1-M03",
+          "title_fr": "Nuances sémantiques",
+          "lessons": [
+            {
+              "id": "C1-M03-L01",
+              "topic": "Conotação e valor expressivo",
+              "status": "planned"
+            },
+            {
+              "id": "C1-M03-L02",
+              "topic": "Parônimos e quase-sinônimos",
+              "status": "planned"
+            },
+            {
+              "id": "C1-M03-L03",
+              "topic": "Intensidade e atenuação",
+              "status": "planned"
+            },
+            {
+              "id": "C1-M03-L04",
+              "topic": "Modalização",
+              "status": "planned"
+            },
+            {
+              "id": "C1-M03-L05",
+              "topic": "Ambiguidade e desambiguação",
+              "status": "planned"
+            },
+            {
+              "id": "C1-M03-L06",
+              "topic": "Precisão terminológica",
+              "status": "planned"
+            },
+            {
+              "id": "C1-M03-L07",
+              "topic": "Análise de nuances",
+              "status": "planned"
+            }
+          ]
+        },
+        {
+          "id": "C1-M04",
+          "title_fr": "Idiomatismes et collocations",
+          "lessons": [
+            {
+              "id": "C1-M04-L01",
+              "topic": "Locuções verbais e nominais",
+              "status": "planned"
+            },
+            {
+              "id": "C1-M04-L02",
+              "topic": "Expressões idiomáticas por contexto",
+              "status": "planned"
+            },
+            {
+              "id": "C1-M04-L03",
+              "topic": "Colocações avançadas",
+              "status": "planned"
+            },
+            {
+              "id": "C1-M04-L04",
+              "topic": "Metáforas convencionais",
+              "status": "planned"
+            },
+            {
+              "id": "C1-M04-L05",
+              "topic": "Provérbios e fórmulas discursivas",
+              "status": "planned"
+            },
+            {
+              "id": "C1-M04-L06",
+              "topic": "Uso e registro de expressões",
+              "status": "planned"
+            },
+            {
+              "id": "C1-M04-L07",
+              "topic": "Produção lexical natural",
+              "status": "planned"
+            }
+          ]
+        },
+        {
+          "id": "C1-M05",
+          "title_fr": "Rhétorique et argumentation",
+          "lessons": [
+            {
+              "id": "C1-M05-L01",
+              "topic": "Estratégias retóricas",
+              "status": "planned"
+            },
+            {
+              "id": "C1-M05-L02",
+              "topic": "Ethos, pathos e logos",
+              "status": "planned"
+            },
+            {
+              "id": "C1-M05-L03",
+              "topic": "Refutação sofisticada",
+              "status": "planned"
+            },
+            {
+              "id": "C1-M05-L04",
+              "topic": "Concessão e nuance",
+              "status": "planned"
+            },
+            {
+              "id": "C1-M05-L05",
+              "topic": "Organização de discurso longo",
+              "status": "planned"
+            },
+            {
+              "id": "C1-M05-L06",
+              "topic": "Argumentação oral espontânea",
+              "status": "planned"
+            },
+            {
+              "id": "C1-M05-L07",
+              "topic": "Debate avançado",
+              "status": "planned"
+            }
+          ]
+        },
+        {
+          "id": "C1-M06",
+          "title_fr": "Synthèse de documents",
+          "lessons": [
+            {
+              "id": "C1-M06-L01",
+              "topic": "Leitura cruzada de fontes",
+              "status": "planned"
+            },
+            {
+              "id": "C1-M06-L02",
+              "topic": "Identificar convergências e divergências",
+              "status": "planned"
+            },
+            {
+              "id": "C1-M06-L03",
+              "topic": "Hierarquizar informação",
+              "status": "planned"
+            },
+            {
+              "id": "C1-M06-L04",
+              "topic": "Paráfrase sem distorção",
+              "status": "planned"
+            },
+            {
+              "id": "C1-M06-L05",
+              "topic": "Síntese neutra",
+              "status": "planned"
+            },
+            {
+              "id": "C1-M06-L06",
+              "topic": "Síntese argumentada",
+              "status": "planned"
+            },
+            {
+              "id": "C1-M06-L07",
+              "topic": "Produção de síntese",
+              "status": "planned"
+            }
+          ]
+        },
+        {
+          "id": "C1-M07",
+          "title_fr": "Analyse critique et médias",
+          "lessons": [
+            {
+              "id": "C1-M07-L01",
+              "topic": "Editorial e ensaio",
+              "status": "planned"
+            },
+            {
+              "id": "C1-M07-L02",
+              "topic": "Discurso político e institucional",
+              "status": "planned"
+            },
+            {
+              "id": "C1-M07-L03",
+              "topic": "Retórica midiática",
+              "status": "planned"
+            },
+            {
+              "id": "C1-M07-L04",
+              "topic": "Viés e enquadramento",
+              "status": "planned"
+            },
+            {
+              "id": "C1-M07-L05",
+              "topic": "Argumentos implícitos",
+              "status": "planned"
+            },
+            {
+              "id": "C1-M07-L06",
+              "topic": "Avaliação crítica de evidências",
+              "status": "planned"
+            },
+            {
+              "id": "C1-M07-L07",
+              "topic": "Comentário analítico",
+              "status": "planned"
+            }
+          ]
+        },
+        {
+          "id": "C1-M08",
+          "title_fr": "Français académique",
+          "lessons": [
+            {
+              "id": "C1-M08-L01",
+              "topic": "Estrutura de ensaio acadêmico",
+              "status": "planned"
+            },
+            {
+              "id": "C1-M08-L02",
+              "topic": "Definição e delimitação de conceitos",
+              "status": "planned"
+            },
+            {
+              "id": "C1-M08-L03",
+              "topic": "Citação e paráfrase responsáveis",
+              "status": "planned"
+            },
+            {
+              "id": "C1-M08-L04",
+              "topic": "Hedging e cautela epistemológica",
+              "status": "planned"
+            },
+            {
+              "id": "C1-M08-L05",
+              "topic": "Conectores acadêmicos",
+              "status": "planned"
+            },
+            {
+              "id": "C1-M08-L06",
+              "topic": "Resumo e abstract",
+              "status": "planned"
+            },
+            {
+              "id": "C1-M08-L07",
+              "topic": "Apresentação acadêmica",
+              "status": "planned"
+            }
+          ]
+        },
+        {
+          "id": "C1-M09",
+          "title_fr": "Français professionnel expert",
+          "lessons": [
+            {
+              "id": "C1-M09-L01",
+              "topic": "Relatório executivo",
+              "status": "planned"
+            },
+            {
+              "id": "C1-M09-L02",
+              "topic": "Proposta e recomendação",
+              "status": "planned"
+            },
+            {
+              "id": "C1-M09-L03",
+              "topic": "Negociação complexa",
+              "status": "planned"
+            },
+            {
+              "id": "C1-M09-L04",
+              "topic": "Comunicação intercultural",
+              "status": "planned"
+            },
+            {
+              "id": "C1-M09-L05",
+              "topic": "Gestão de conflito",
+              "status": "planned"
+            },
+            {
+              "id": "C1-M09-L06",
+              "topic": "Apresentação técnica",
+              "status": "planned"
+            },
+            {
+              "id": "C1-M09-L07",
+              "topic": "Simulação profissional avançada",
+              "status": "planned"
+            }
+          ]
+        },
+        {
+          "id": "C1-M10",
+          "title_fr": "Compréhension orale C1",
+          "lessons": [
+            {
+              "id": "C1-M10-L01",
+              "topic": "Conferências e entrevistas longas",
+              "status": "planned"
+            },
+            {
+              "id": "C1-M10-L02",
+              "topic": "Debates rápidos e sobreposição",
+              "status": "planned"
+            },
+            {
+              "id": "C1-M10-L03",
+              "topic": "Inferências e subentendidos",
+              "status": "planned"
+            },
+            {
+              "id": "C1-M10-L04",
+              "topic": "Humor, ironia e implícitos",
+              "status": "planned"
+            },
+            {
+              "id": "C1-M10-L05",
+              "topic": "Variação de sotaques",
+              "status": "planned"
+            },
+            {
+              "id": "C1-M10-L06",
+              "topic": "Tomada de notas e síntese",
+              "status": "planned"
+            },
+            {
+              "id": "C1-M10-L07",
+              "topic": "Listening avançado",
+              "status": "planned"
+            }
+          ]
+        },
+        {
+          "id": "C1-M11",
+          "title_fr": "Compréhension écrite et production C1",
+          "lessons": [
+            {
+              "id": "C1-M11-L01",
+              "topic": "Textos abstratos e literários",
+              "status": "planned"
+            },
+            {
+              "id": "C1-M11-L02",
+              "topic": "Argumentação densa",
+              "status": "planned"
+            },
+            {
+              "id": "C1-M11-L03",
+              "topic": "Síntese de múltiplas fontes",
+              "status": "planned"
+            },
+            {
+              "id": "C1-M11-L04",
+              "topic": "Ensaio crítico",
+              "status": "planned"
+            },
+            {
+              "id": "C1-M11-L05",
+              "topic": "Produção formal sofisticada",
+              "status": "planned"
+            },
+            {
+              "id": "C1-M11-L06",
+              "topic": "Revisão de estilo e precisão",
+              "status": "planned"
+            },
+            {
+              "id": "C1-M11-L07",
+              "topic": "Portfólio C1",
+              "status": "planned"
+            }
+          ]
+        },
+        {
+          "id": "C1-M12",
+          "title_fr": "Consolidation C1",
+          "lessons": [
+            {
+              "id": "C1-M12-L01",
+              "topic": "Auditoria global de precisão",
+              "status": "planned"
+            },
+            {
+              "id": "C1-M12-L02",
+              "topic": "Vocabulário avançado e collocations",
+              "status": "planned"
+            },
+            {
+              "id": "C1-M12-L03",
+              "topic": "Listening integrado",
+              "status": "planned"
+            },
+            {
+              "id": "C1-M12-L04",
+              "topic": "Reading integrado",
+              "status": "planned"
+            },
+            {
+              "id": "C1-M12-L05",
+              "topic": "Writing avançado cronometrado",
+              "status": "planned"
+            },
+            {
+              "id": "C1-M12-L06",
+              "topic": "Speaking avançado cronometrado",
+              "status": "planned"
+            },
+            {
+              "id": "C1-M12-L07",
+              "topic": "Avaliação integrada C1",
+              "status": "planned"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
