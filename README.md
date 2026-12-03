@@ -32,8 +32,47 @@ O índice curricular de origem contém **57 módulos e 399 tópicos de aula plan
 - `content/curriculum/`: índice de currículo e CSV de rastreabilidade proposto.
 - `content/tef/`: tabelas versionadas por finalidade.
 - `content/examples/`: exemplos pedagógicos originais.
+- `backend/`: runtime FastAPI local e testes da fundação.
+- `frontend/`: shell React/Vite, tema local e testes da fundação.
 - `prompts/`: prompts operacionais.
 - `archive/v1-original/`: cópia dos documentos originais preservados.
+
+## Execução local da M1
+
+Requisito da máquina de desenvolvimento: Windows 11 64-bit, Python 3.14+, Node.js 24+ e npm 11+.
+
+### Backend
+
+No PowerShell, na raiz do projeto:
+
+```powershell
+python -m venv backend/.venv
+backend/.venv/Scripts/python.exe -m pip install -r backend/requirements.lock
+backend/.venv/Scripts/python.exe -m uvicorn app.main:app --app-dir backend --host 127.0.0.1 --port 8000
+```
+
+Health local: `http://127.0.0.1:8000/api/v1/health`.
+
+### Frontend
+
+Em outro terminal:
+
+```powershell
+npm --prefix frontend ci
+npm --prefix frontend run dev
+```
+
+Interface: `http://127.0.0.1:5173`. O proxy Vite encaminha `/api` para o backend local. Nenhum CDN ou serviço remoto é necessário para a fundação.
+
+Testes:
+
+```powershell
+backend/.venv/Scripts/python.exe -m pytest -q backend
+npm --prefix frontend test -- --run
+npm --prefix frontend run build
+```
+
+Esta seção descreve apenas a M1. Modelos de domínio, migrações e conteúdo executável serão tratados nas milestones seguintes.
 
 ## Limites e avisos
 - Simulados internos não são provas oficiais e não devem prometer equivalência psicométrica.
